@@ -29,6 +29,13 @@ export default function AboutPage() {
             where the tier supports it.
           </p>
           <p>
+            Most Excel templates sell for $5–30 — a generic layout, not a
+            system. ProfitIQS prices the Complete tier at $249 because it's
+            not a template: it's a full industry-specific build, with the
+            depth that takes. We haven't found another Excel-based product
+            priced that high for a single industry.
+          </p>
+          <p>
             Every system is a real Excel workbook — no monthly bill, no
             dashboard that logs you out. You receive the actual Excel files
             for your business to use under the included license terms — no
