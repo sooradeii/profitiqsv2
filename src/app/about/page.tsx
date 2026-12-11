@@ -34,6 +34,12 @@ export default function AboutPage() {
             for your business to use under the included license terms — no
             login or subscription required.
           </p>
+          <p>
+            ProfitIQS is built and run independently by Sabari B. It isn&apos;t
+            a venture-backed company, and it isn&apos;t affiliated with any
+            other similarly-named product or software — just one person
+            building Excel systems for business owners.
+          </p>
         </div>
       </Reveal>
     </div>
