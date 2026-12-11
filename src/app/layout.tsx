@@ -47,22 +47,32 @@ export const metadata: Metadata = {
     title: DEFAULT_TITLE,
     description: DEFAULT_DESCRIPTION,
     url: SITE.url,
+    images: [{ url: "/assets/brand/og-image.png", width: 1200, height: 630, alt: SITE.name }],
   },
   twitter: {
     card: "summary_large_image",
     title: DEFAULT_TITLE,
     description: DEFAULT_DESCRIPTION,
+    images: ["/assets/brand/og-image.png"],
   },
   alternates: { canonical: "/" },
 };
 
+// alternateName/description help Google's entity resolution distinguish
+// this brand from similarly-named, unrelated products -- the exact
+// "ProfitIQS" spelling needs to resolve to this Organization, not to a
+// different product that merely sounds similar.
 const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: SITE.name,
+  alternateName: ["Profit IQS", "ProfitIQS.com"],
   url: SITE.url,
   logo: `${SITE.url}/assets/brand/profitiqs-logo.png`,
+  image: `${SITE.url}/assets/brand/og-image.png`,
   email: SITE.supportEmail,
+  description: DEFAULT_DESCRIPTION,
+  founder: { "@type": "Person", name: "Sabari B" },
 };
 
 const websiteJsonLd = {

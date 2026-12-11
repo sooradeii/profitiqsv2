@@ -4,7 +4,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { ShieldCheck } from "lucide-react";
 import { getNiches, getProductsByNiche, canBuyNow } from "@/lib/products";
-import { REVIEW_MODE, isPublishedNicheSlug, isPublishedProduct } from "@/lib/site-config";
+import { SITE, REVIEW_MODE, isPublishedNicheSlug, isPublishedProduct } from "@/lib/site-config";
 import { Reveal } from "@/components/reveal";
 import { TrackView } from "@/components/track-view";
 import { BuyNowLink } from "@/components/buy-now-link";
@@ -33,10 +33,15 @@ export async function generateMetadata({
   if (!isPublishedNicheSlug(slug)) return {};
   const niche = getNiches().find((n) => n.slug === slug);
   if (!niche) return {};
+  const complete = getProductsByNiche(slug).find((p) => p.tier === "complete" && isPublishedProduct(p.id));
   return {
-    title: niche.shortName,
+    // Full descriptive name (matches the on-page H1) instead of the
+    // short nav label -- this is the exact phrase people search for
+    // this niche, so it carries the keyword weight the short name doesn't.
+    title: niche.industry,
     description: `${niche.industry} — ${niche.heroLine}`,
     alternates: { canonical: `/industries/${slug}` },
+    openGraph: complete?.coverImage ? { images: [{ url: complete.coverImage }] } : undefined,
   };
 }
 
@@ -57,8 +62,19 @@ export default async function IndustryPage({
     .sort((a, b) => TIER_ORDER.indexOf(a.tier) - TIER_ORDER.indexOf(b.tier));
   const complete = products.find((p) => p.tier === "complete");
 
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "ProfitIQS", item: SITE.url },
+      { "@type": "ListItem", position: 2, name: "Industries", item: `${SITE.url}/industries` },
+      { "@type": "ListItem", position: 3, name: niche.industry, item: `${SITE.url}/industries/${niche.slug}` },
+    ],
+  };
+
   return (
     <div>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <TrackView event={{ name: "industry_view", slug: niche.slug }} />
       {complete?.digistoreProductId && (
         <DigistorePromocode referenceProductId={complete.digistoreProductId} />
