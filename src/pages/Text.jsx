@@ -8,7 +8,8 @@ import { trades, TIERS, pictures } from "../trades.js";
 import { search } from "../search.js";
 import { affiliateMail, AskForOne, Glass, Mail } from "../parts/Find.jsx";
 import { PlayLink, Vsl } from "../parts/Vsl.jsx";
-import { links, EMAIL, PHONE } from "../links.js";
+import { Support } from "../parts/Support.jsx";
+import { links, EMAIL } from "../links.js";
 import { Top } from "../parts/Top.jsx";
 import { Questions, Rise, Terms } from "../parts/Blocks.jsx";
 
@@ -21,11 +22,14 @@ export function Faq() {
 }
 export function Contact() {
   return (
-    <section className="contact">
-      <h1>Write to us.</h1>
-      <a className="huge" href={`mailto:${EMAIL}`}>{EMAIL}</a>
-      <div><p>Your message is read directly, not passed through a ticket system. For a product problem, tell us the product, the edition, what you tried to do and what happened instead.</p><p>Prefer the phone?<br /><a className="plain" href={`tel:${PHONE.replace(/ /g, "")}`}>{PHONE}</a></p></div>
-    </section>
+    <>
+      <section className="contact">
+        <h1>Write to us.</h1>
+        <a className="huge" href={`mailto:${EMAIL}`}>{EMAIL}</a>
+        <p>Your message is read directly, not passed through a ticket system.</p>
+      </section>
+      <Support title="What is it about?" first />
+    </>
   );
 }
 export function About() {
@@ -56,7 +60,7 @@ export function ThankYou() {
         </ol>
         <p className="small">Digistore24 took the payment, so your card statement shows a charge from Digistore24, not from ProfitIQS. <a className="plain" href={links.refund}>Refund policy</a></p>
       </section>
-      <section className="ask"><h2>Something missing?</h2><div className="help"><p>No email, a file that does not open or a question about the bill: write or call and we will help.</p><a className="button" href={`mailto:${EMAIL}?subject=${encodeURIComponent("Help with my order")}`}>Email support</a><a className="plain" href={`tel:${PHONE.replace(/ /g, "")}`}>{PHONE}</a></div></section>
+      <Support title="Need a hand?" />
     </>
   );
 }

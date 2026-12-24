@@ -43,19 +43,20 @@ Thank you`,
 };
 
 // A ready-made email: change it here, then copy it or open it in the mail app.
-export function Mail({ mail, children }) {
-  const [body, setBody] = useState(mail.body), [said, setSaid] = useState("");
+export function Mail({ mail, own, children }) {
+  const [body, setBody] = useState(mail.body), [said, setSaid] = useState(""), [typed, setTyped] = useState("");
+  const subject = own ? typed.trim() || "A question for ProfitIQS" : mail.subject, q = encodeURIComponent, lines = q(body.replace(/\n/g, "\r\n"));
   useEffect(() => { setBody(mail.body); setSaid(""); }, [mail.body]);
   const copy = async () => {
-    const all = `To: ${EMAIL}\nSubject: ${mail.subject}\n\n${body}`;
+    const all = `To: ${EMAIL}\nSubject: ${subject}\n\n${body}`;
     try { await navigator.clipboard.writeText(all); setSaid("Copied. Paste it into a new email."); } catch { setSaid("Your browser blocked copying. Select the text and copy it."); }
   };
   return (
     <div className="mail">
       {children}
-      <dl><div><dt>To</dt><dd>{EMAIL}</dd></div><div><dt>Subject</dt><dd>{mail.subject}</dd></div></dl>
+      <dl><div><dt>To</dt><dd>{EMAIL}</dd></div><div><dt>Subject</dt><dd>{own ? <input aria-label="Subject" value={typed} onChange={(e) => { setTyped(e.target.value); setSaid(""); }} placeholder="What is it about?" /> : subject}</dd></div></dl>
       <textarea aria-label="Your email" value={body} onChange={(e) => { setBody(e.target.value); setSaid(""); }} rows={12} spellCheck="false" />
-      <div className="mail-go"><button className="button" onClick={copy}>Copy the email</button><a className="plain" href={`mailto:${EMAIL}?subject=${encodeURIComponent(mail.subject)}&body=${encodeURIComponent(body.replace(/\n/g, "\r\n"))}`}>Open in my mail app</a></div>
+      <div className="mail-go"><button className="button" onClick={copy}>Copy the email</button><a className="plain" href={`mailto:${EMAIL}?subject=${q(subject)}&body=${lines}`}>Open in my mail app</a><a className="plain" target="_blank" rel="noreferrer" href={`https://mail.google.com/mail/?view=cm&fs=1&to=${q(EMAIL)}&su=${q(subject)}&body=${lines}`}>Open in Gmail</a></div>
       <p className="mail-said" role="status">{said}</p>
     </div>
   );
