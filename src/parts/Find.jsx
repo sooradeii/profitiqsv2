@@ -1,3 +1,4 @@
+import { pic as picture } from "../pic.js";
 import { useEffect, useRef, useState } from "react";
 import { pictures } from "../trades.js";
 import { search } from "../search.js";
@@ -88,7 +89,7 @@ export function Finder({ up, autoFocus, start = "" }) {
       <button className="button">Find it</button>
       {open && typed && (
         <div className="finder-list">
-          {show.map((t) => <a key={t.slug} href={`/industries/${t.slug}`}><img src={`/hero/${pictures[t.slug][0]}.webp`} alt="" /><b>{t.label}</b></a>)}
+          {show.map((t) => <a key={t.slug} href={`/industries/${t.slug}`}><img {...picture(pictures[t.slug][0], 60)} alt="" /><b>{t.label}</b></a>)}
           <button type="button" onClick={() => openFind({ ask: typed })}>{show.length ? "Not here? Ask us to make it" : <><b>No “{typed}” workbook yet.</b><span>Ask us to make it</span></>}</button>
         </div>
       )}

@@ -1,3 +1,4 @@
+import { pic as picture } from "../pic.js";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence, motion, useInView, useMotionValue, useReducedMotion, useScroll, useTransform, animate } from "framer-motion";
 import { trades, TIERS, pictures } from "../trades.js";
@@ -6,6 +7,7 @@ import { search } from "../search.js";
 import { AskForOne, Glass, openFind } from "./Find.jsx";
 import { Workbook, SAYS } from "./Workbook.jsx";
 import { faq } from "../content.js";
+import { seo } from "../seo.js";
 
 const ease = [0.22, 1, 0.36, 1];
 export function Rise({ children, className = "", delay = 0, as = "div" }) {
@@ -67,13 +69,17 @@ export function Promise60() {
   );
 }
 
-export function Questions({ only }) {
-  const list = only ? faq.filter((f) => only.includes(f.q)) : faq;
+export function Questions({ only, list: given }) {
+  const list = given || (only ? faq.filter((f) => only.includes(f.q)) : faq);
   return (
     <div className="faq">
       {list.map((f) => <details key={f.q}><summary>{f.q}<i /></summary><p>{f.a}</p></details>)}
     </div>
   );
+}
+
+export function Terms({ slug }) {
+  return <dl>{seo[slug].terms.map(([a, d]) => <div key={a}><dt>{a}</dt><dd>{d}</dd></div>)}</dl>;
 }
 
 export function TradeList({ heading }) {
@@ -98,7 +104,7 @@ export function TradeList({ heading }) {
         <div className="find-card" aria-hidden="true">
           <AnimatePresence mode="popLayout" initial={false}>
             <motion.div key={on.slug} initial={{ opacity: 0, y: 50, scale: 0.94 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: -30 }} transition={{ duration: 0.45, ease }}>
-              {pic && <img src={`/hero/${pic[0]}.webp`} alt="" />}
+              {pic && <img {...picture(pic[0], "(max-width: 760px) 70vw, 560px")} alt="" />}
               <p>{on.line}</p>
             </motion.div>
           </AnimatePresence>

@@ -1,3 +1,4 @@
+import { pic as picture } from "../pic.js";
 import { useEffect, useRef, useState } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { trades, pictures } from "../trades.js";
@@ -34,7 +35,7 @@ export function Vsl({ film, line, pic, cta, note }) {
         <video ref={video} src={`/video/${film}.mp4`} preload="none" playsInline disablePictureInPicture disableRemotePlayback onContextMenu={(e) => e.preventDefault()}
           onPlaying={() => setIs("playing")} onPause={() => video.current.ended || setIs("paused")} onEnded={() => setIs("ended")} onError={() => is !== "cover" && setIs("failed")}
           onTimeUpdate={(e) => { bar.current.style.transform = `scaleX(${e.target.currentTime / (e.target.duration || 1)})`; }} />
-        {covered && <div className={"vsl-cover" + (pic === "all" ? " all" : "")}>{pic === "all" ? <div className="vsl-all">{trades.map((t) => <img key={t.slug} src={`/hero/${pictures[t.slug][0]}.webp`} alt="" />)}</div> : pic && <img src={`/hero/${pic}.webp`} alt="" />}<h2 className={line.length > 48 ? "long" : ""}>{line}</h2></div>}
+        {covered && <div className={"vsl-cover" + (pic === "all" ? " all" : "")}>{pic === "all" ? <div className="vsl-all">{trades.map((t) => <img key={t.slug} {...picture(pictures[t.slug][0], "13vw")} alt="" loading="lazy" />)}</div> : pic && <img {...picture(pic, "(max-width: 760px) 80vw, 45vw")} alt="" loading="lazy" />}<h2 className={line.length > 48 ? "long" : ""}>{line}</h2></div>}
         {is !== "ended" && (
           <button className="vsl-press" onClick={press} aria-label={is === "playing" ? "Pause the film" : is === "paused" ? "Keep watching" : `Play the film, ${min} minutes`}>
             <span className="vsl-play"><i><Tri /></i><b>{is === "loading" ? "Starting" : is === "failed" ? "It did not load. Try again" : is === "paused" ? "Keep watching" : <>Play the film<small>{min} minutes, with sound</small></>}</b></span>

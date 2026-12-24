@@ -1,3 +1,4 @@
+import { pic as picture } from "./pic.js";
 import { useLayoutEffect, useRef, useState } from "react";
 import { motion, useMotionValue, useMotionValueEvent, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { Finder } from "./parts/Find.jsx";
@@ -59,7 +60,7 @@ function Thing({ t, i, p, box, l }) {
   const scale = useTransform(p, (v) => 1 + (small - 1) * go(v));
   return (
     <motion.div className="thing" style={{ width: wide, height: tall, x, y, scale, rotate: t.turn || 0 }}>
-      <img src={`/hero/${t.img}.webp`} alt="" style={{ animationDelay: `${i * 0.05}s` }} />
+      <img {...picture(t.img, wide)} alt="" style={{ animationDelay: `${i * 0.05}s` }} />
     </motion.div>
   );
 }

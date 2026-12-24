@@ -1,0 +1,1237 @@
+{
+ "1099-income": {
+  "title": "1099 Excel spreadsheet: income, miles and taxes",
+  "h1": "The 1099 spreadsheet for income, expenses, miles and tax savings.",
+  "near": [
+   "small-business",
+   "digital-marketing-agency",
+   "trucking-owner-operator"
+  ],
+  "terms": [
+   [
+    "Net profit after expenses",
+    "What is left from client payments once business expenses are taken out."
+   ],
+   [
+    "Client profitability",
+    "How much each client earns you once the time and costs of their work are counted."
+   ],
+   [
+    "Estimated tax set-aside",
+    "The share of profit to put aside for quarterly estimated taxes so the bill is not a surprise."
+   ],
+   [
+    "Accounts receivable",
+    "Money clients owe you for invoices already sent."
+   ],
+   [
+    "Business mileage",
+    "Miles driven for business, logged as you go for your tax preparer."
+   ],
+   [
+    "Cash flow",
+    "Money coming in and going out month by month, which can differ from profit when clients pay late."
+   ]
+  ],
+  "qa": [
+   [
+    "I use my bank app. Do I need this?",
+    "A bank app shows money in and out. This workbook adds client profitability, mileage, estimated-tax planning and a year-end package on top. If the bank app already answers those questions for you, you may not need it."
+   ],
+   [
+    "I already use accounting software. Do I need this?",
+    "Accounting software records transactions. This is an owner's analysis tool: client profitability, forecasting, tax planning. Some people use both; some only need one."
+   ],
+   [
+    "Will it lower my taxes?",
+    "No tool can promise that. It helps you track deductible expenses and plan estimated taxes; your tax preparer decides what applies to you."
+   ],
+   [
+    "Is it for US contractors only?",
+    "It is built around US 1099 work and estimated taxes. Contractors elsewhere should check the Field Guide first."
+   ]
+  ],
+  "not": [
+   "People without desktop Microsoft Excel",
+   "Contractors who want invoicing, payments or bank syncing in one app",
+   "Anyone expecting tax advice, the tax figures are planning estimates",
+   "Businesses with employees and payroll, which need different tools"
+  ]
+ },
+ "airbnb": {
+  "title": "Airbnb Excel spreadsheet: profit per listing",
+  "h1": "The Airbnb spreadsheet that shows what every booking leaves you.",
+  "near": [
+   "rental-portfolio",
+   "property-management",
+   "cleaning-service"
+  ],
+  "terms": [
+   [
+    "Occupancy rate",
+    "The share of available nights that were booked."
+   ],
+   [
+    "ADR (average daily rate)",
+    "Average booking revenue per booked night."
+   ],
+   [
+    "RevPAR",
+    "Revenue per available night, occupancy and nightly rate combined into one number."
+   ],
+   [
+    "Profit per property",
+    "What each listing earns after cleaning, fees, supplies and repairs."
+   ],
+   [
+    "Return on investment",
+    "Profit compared with what you put into the property."
+   ],
+   [
+    "Cleaning cost per turnover",
+    "What each changeover costs, which adds up fast with short stays."
+   ]
+  ],
+  "qa": [
+   [
+    "Airbnb already shows my earnings. What does this add?",
+    "The platform shows payouts. This workbook adds expenses, cleaning, maintenance, property profitability, ROI and tax set-aside. If payouts are all you need, you may not need it."
+   ],
+   [
+    "I use a property management tool. Do they overlap?",
+    "Those tools run bookings and messaging. This is an owner's analysis workbook for profit, ROI and taxes. They can work side by side."
+   ],
+   [
+    "Will it increase my bookings?",
+    "No. It does not touch your listings. It shows your numbers so you can decide what to change."
+   ],
+   [
+    "Does it connect to Airbnb?",
+    "No. It is an Excel workbook; you enter or paste your booking data."
+   ]
+  ],
+  "not": [
+   "Hosts without desktop Microsoft Excel",
+   "Anyone wanting automatic booking imports or channel management",
+   "Large property managers needing multi-user cloud reporting",
+   "Hosts looking for pricing or listing optimization software"
+  ]
+ },
+ "auto-repair": {
+  "title": "Auto repair shop Excel spreadsheet: job profit",
+  "h1": "The auto repair shop spreadsheet that shows what each repair order costs.",
+  "near": [
+   "small-business",
+   "trucking-owner-operator",
+   "manufacturing"
+  ],
+  "terms": [
+   [
+    "Average repair order (ARO)",
+    "Total revenue divided by the number of repair orders. A simple way to see whether tickets are growing."
+   ],
+   [
+    "Car count",
+    "How many vehicles the shop serviced in a period. Paired with ARO it explains where revenue came from."
+   ],
+   [
+    "Gross margin",
+    "What is left after parts cost, as a share of revenue. The Elite dashboard shows it against a planning target."
+   ],
+   [
+    "Technician productivity",
+    "How much billable work each technician produces for the hours they are paid."
+   ],
+   [
+    "Bay utilization",
+    "How much of the available bay time is actually used for paying work."
+   ],
+   [
+    "Comeback rate",
+    "The share of jobs that return for the same problem. Every comeback costs bay time and technician hours."
+   ]
+  ],
+  "qa": [
+   [
+    "My shop software has reports. Do I need this?",
+    "Many shop systems focus on writing ROs and invoicing. This workbook is for the owner-level view across labor, parts, technicians, bays, expenses and taxes in one place. If your current reports already answer those questions, you may not need it."
+   ],
+   [
+    "Do I have to enter my data twice?",
+    "That is a fair concern. The workbook needs repair orders and expenses entered (or pasted) in. Owners who already export data from their shop system will find it easier."
+   ],
+   [
+    "Will this make my shop more profitable?",
+    "No tool can promise that. The workbook shows the numbers clearly; what changes is up to the decisions you make with them."
+   ],
+   [
+    "Does it replace my accountant?",
+    "No. It produces an accountant-ready summary and tax set-aside estimates for planning. Tax figures are estimates, not advice."
+   ]
+  ],
+  "not": [
+   "Shops that do not use, or cannot run, desktop Microsoft Excel",
+   "Owners looking for software that writes repair orders, schedules or invoices customers",
+   "Anyone expecting the tool to fix profit on its own without reviewing the numbers",
+   "Multi-location groups that need live, multi-user cloud reporting"
+  ]
+ },
+ "cleaning-service": {
+  "title": "Cleaning business Excel spreadsheet: job profit",
+  "h1": "The cleaning business spreadsheet for job costs and crew hours.",
+  "near": [
+   "lawn-care",
+   "pest-control",
+   "airbnb"
+  ],
+  "terms": [
+   [
+    "Job profitability",
+    "What each job leaves after crew time and supplies."
+   ],
+   [
+    "Crew productivity",
+    "How much paid work each crew completes for the hours it works."
+   ],
+   [
+    "Recurring revenue",
+    "Revenue from regular customers and contracts that repeats each month."
+   ],
+   [
+    "Customer retention",
+    "How many customers keep booking over time."
+   ],
+   [
+    "Accounts receivable",
+    "Money customers owe for completed jobs."
+   ],
+   [
+    "Expense ratio",
+    "Expenses as a share of revenue."
+   ]
+  ],
+  "qa": [
+   [
+    "My scheduling app tracks jobs. Do I need this?",
+    "Scheduling apps run the calendar. This workbook adds job profitability, crew productivity, recurring revenue, cash flow and tax set-aside. If your app already answers those, you may not need it."
+   ],
+   [
+    "Is my business too small for this?",
+    "Essential is designed for the core numbers: jobs, expenses, a dashboard, a health snapshot and tax set-aside. Elite is for owners managing crews and contracts."
+   ],
+   [
+    "Will it win me more clients?",
+    "No. It shows your numbers so you can decide what to price, keep or change."
+   ],
+   [
+    "Does it schedule my crews?",
+    "No. It is an analysis workbook, not scheduling software."
+   ]
+  ],
+  "not": [
+   "Owners without desktop Microsoft Excel",
+   "Anyone needing scheduling, dispatch or invoicing software",
+   "Franchise systems requiring multi-location cloud reporting",
+   "Owners who will not log jobs regularly"
+  ]
+ },
+ "construction": {
+  "title": "Construction job costing Excel spreadsheet",
+  "h1": "The job costing spreadsheet that sets real costs against budget.",
+  "near": [
+   "roofing",
+   "electrical-contractor",
+   "plumbing-contractor"
+  ],
+  "terms": [
+   [
+    "Job cost to date",
+    "Everything spent on a project so far, against its budget."
+   ],
+   [
+    "Gross margin per project",
+    "What a project keeps after its direct costs, as a share of the contract."
+   ],
+   [
+    "Work in progress (WIP)",
+    "Whether you have billed more or less than the work actually completed."
+   ],
+   [
+    "Change order value",
+    "Extra work agreed after the original contract."
+   ],
+   [
+    "Backlog",
+    "Contracted work not yet completed."
+   ],
+   [
+    "Accounts receivable",
+    "Money owed on invoices and draws already billed."
+   ]
+  ],
+  "qa": [
+   [
+    "I have estimating software. Do I need this?",
+    "Estimating tools build the bid. This workbook tracks what actually happens: job costs, WIP, change orders, receivables, cash flow and tax set-aside. If your current tools already show that, you may not need it."
+   ],
+   [
+    "Does job costing take long?",
+    "Fair. The workbook needs costs entered against projects. Contractors who already collect receipts by job will find it straightforward."
+   ],
+   [
+    "Will it make my jobs more profitable?",
+    "No tool can promise that. It shows job costs and margins clearly so you can bid and manage with real numbers."
+   ],
+   [
+    "Is it full construction accounting?",
+    "No. It is an owner's analysis workbook, not accounting or project-management software."
+   ]
+  ],
+  "not": [
+   "Contractors without desktop Microsoft Excel",
+   "Firms needing certified payroll, lien management or full construction accounting",
+   "Large GCs requiring multi-user, real-time project systems",
+   "Anyone who will not record costs against projects"
+  ]
+ },
+ "dental-practice": {
+  "title": "Dental practice Excel spreadsheet: production",
+  "h1": "The dental practice spreadsheet for production and collections.",
+  "near": [
+   "small-business",
+   "1099-income",
+   "restaurant"
+  ],
+  "terms": [
+   [
+    "Production",
+    "The value of dentistry performed in a period."
+   ],
+   [
+    "Collections",
+    "Money actually received, from patients and insurers."
+   ],
+   [
+    "Collection rate",
+    "Collections as a share of production."
+   ],
+   [
+    "Case acceptance",
+    "The share of presented treatment that patients accept."
+   ],
+   [
+    "Recall rate",
+    "How many patients return for their recall visits."
+   ],
+   [
+    "New patients",
+    "How many new patients the practice adds each month."
+   ]
+  ],
+  "qa": [
+   [
+    "My practice software has reports. Do I need this?",
+    "Practice software runs scheduling, charting and billing. This workbook is an owner's business view across production, collections, providers, hygiene, payroll, supplies, marketing ROI and taxes. If your reports already cover that, you may not need it."
+   ],
+   [
+    "Is patient data safe?",
+    "It is a local Excel file on your computer, not a cloud system. Keep patient-identifying information out of it unless your practice's own HIPAA compliance policy allows it, that is each practice's call, not something this workbook decides for you."
+   ],
+   [
+    "Will it grow my practice?",
+    "No tool can promise that. It shows the numbers so you can decide where to focus."
+   ],
+   [
+    "Does it connect to my practice software?",
+    "No. It is an Excel workbook; data is entered or pasted in."
+   ]
+  ],
+  "not": [
+   "Practices without desktop Microsoft Excel",
+   "Anyone wanting automatic syncing with practice management software",
+   "Practices that cannot keep patient data out of spreadsheets under their compliance policy",
+   "Large DSOs needing enterprise reporting"
+  ]
+ },
+ "digital-marketing-agency": {
+  "title": "Marketing agency Excel spreadsheet: client profit",
+  "h1": "The agency spreadsheet that shows which clients make you money.",
+  "near": [
+   "1099-income",
+   "ecommerce",
+   "small-business"
+  ],
+  "terms": [
+   [
+    "Monthly recurring revenue (MRR)",
+    "Retainer revenue that repeats each month."
+   ],
+   [
+    "Client profitability",
+    "What each client earns after the cost of delivering their work."
+   ],
+   [
+    "Average retainer",
+    "Typical monthly value of a client retainer."
+   ],
+   [
+    "Pipeline value",
+    "The value of open proposals and leads."
+   ],
+   [
+    "Accounts receivable",
+    "Money clients owe on invoices already sent."
+   ],
+   [
+    "Net margin",
+    "What the agency keeps after all costs, as a share of revenue."
+   ]
+  ],
+  "qa": [
+   [
+    "We have a project tool. Do we need this?",
+    "Project tools track tasks and time. This workbook is the owner's financial view: client and service profitability, retainers, pipeline, receivables, cash flow and tax set-aside. If you already have that, you may not need it."
+   ],
+   [
+    "Is our agency too small for this?",
+    "Essential covers the core: client revenue, expenses, a dashboard, a health snapshot and tax set-aside. Elite is for agencies managing pipelines, retainers and several services."
+   ],
+   [
+    "Will it get us more clients?",
+    "No. It shows your numbers so you can decide which clients and services to focus on."
+   ],
+   [
+    "Is it software we have to set up and maintain?",
+    "No. It is a downloadable Excel workbook for the agency's numbers. It is not an AI or automation tool; you enter your data and the reports are built in."
+   ]
+  ],
+  "not": [
+   "Agencies without desktop Microsoft Excel",
+   "Teams wanting time tracking, task management or client reporting dashboards",
+   "Large agencies needing multi-user, real-time financial systems",
+   "Owners who will not log revenue and costs regularly"
+  ]
+ },
+ "ecommerce": {
+  "title": "Ecommerce Excel spreadsheet: profit by product",
+  "h1": "The ecommerce spreadsheet for margin after fees, shipping and returns.",
+  "near": [
+   "manufacturing",
+   "digital-marketing-agency",
+   "small-business"
+  ],
+  "terms": [
+   [
+    "Average order value (AOV)",
+    "Revenue divided by the number of orders."
+   ],
+   [
+    "ROAS",
+    "Revenue generated for each dollar of ad spend."
+   ],
+   [
+    "SKU margin",
+    "What each product keeps after its cost."
+   ],
+   [
+    "Refund rate",
+    "Refunds as a share of orders or revenue."
+   ],
+   [
+    "Inventory value",
+    "The cost value of stock on hand."
+   ],
+   [
+    "Customer lifetime value",
+    "What a customer spends over all their orders."
+   ]
+  ],
+  "qa": [
+   [
+    "Shopify shows my sales. What does this add?",
+    "The platform shows sales. This workbook adds product cost, ads, refunds, inventory, cash flow and tax set-aside to show profit. If you already see that, you may not need it."
+   ],
+   [
+    "Does it connect to my store?",
+    "No. It is an Excel workbook; you enter or paste exported data."
+   ],
+   [
+    "Will it increase my sales?",
+    "No. It shows your numbers so you can decide what to promote, reorder or cut."
+   ],
+   [
+    "Can it compare several sales channels?",
+    "Elite includes a sales channels sheet to compare them; Essential tracks sales overall."
+   ]
+  ],
+  "not": [
+   "Sellers without desktop Microsoft Excel",
+   "Stores wanting automatic order syncing or real-time dashboards",
+   "Large brands needing inventory management software",
+   "Sellers who will not export or enter their data"
+  ]
+ },
+ "electrical-contractor": {
+  "title": "Electrician Excel spreadsheet: job costs, profit",
+  "h1": "The electrical contractor spreadsheet for cost and profit by job.",
+  "near": [
+   "plumbing-contractor",
+   "hvac",
+   "construction"
+  ],
+  "terms": [
+   [
+    "Job margin",
+    "What a job keeps after materials and labor."
+   ],
+   [
+    "Revenue per electrician",
+    "How much billed work each electrician produces."
+   ],
+   [
+    "Lead conversion",
+    "The share of leads that become paid jobs."
+   ],
+   [
+    "AR aging",
+    "Unpaid invoices grouped by how long they have been outstanding."
+   ],
+   [
+    "Average job value",
+    "Typical revenue per job."
+   ],
+   [
+    "Cash flow",
+    "Money in and out each month, which can differ from profit when customers pay late."
+   ]
+  ],
+  "qa": [
+   [
+    "My field service app has reports. Do I need this?",
+    "Field apps dispatch and invoice. This workbook is the owner's view of job profit, electrician performance, leads, receivables aging, cash flow and tax set-aside. If you already see that, you may not need it."
+   ],
+   [
+    "Does it work for a one-person shop?",
+    "Essential is built for the core numbers: jobs, expenses, a dashboard, a health snapshot and tax set-aside."
+   ],
+   [
+    "Will it make my jobs more profitable?",
+    "No tool can promise that. It shows job costs and margins so you can quote and manage with real numbers."
+   ],
+   [
+    "Does it dispatch or invoice?",
+    "No. It is an analysis workbook, not field service software."
+   ]
+  ],
+  "not": [
+   "Contractors without desktop Microsoft Excel",
+   "Anyone needing dispatch, scheduling or invoicing software",
+   "Large firms requiring multi-user, real-time reporting",
+   "Owners who will not log jobs regularly"
+  ]
+ },
+ "hvac": {
+  "title": "HVAC Excel spreadsheet: job and tech profit",
+  "h1": "The HVAC spreadsheet that shows which jobs and techs do well.",
+  "near": [
+   "plumbing-contractor",
+   "electrical-contractor",
+   "roofing"
+  ],
+  "terms": [
+   [
+    "Average ticket",
+    "Typical revenue per service call."
+   ],
+   [
+    "Service call margin",
+    "What service calls keep after labor and parts."
+   ],
+   [
+    "Active maintenance agreements",
+    "Customers on a current agreement, the base of recurring work."
+   ],
+   [
+    "Estimate close rate",
+    "The share of estimates that become jobs."
+   ],
+   [
+    "Accounts receivable",
+    "Money owed on invoices already sent."
+   ],
+   [
+    "Monthly revenue trend",
+    "Revenue month by month, which shows the seasonal pattern."
+   ]
+  ],
+  "qa": [
+   [
+    "My dispatch software has reports. Do I need this?",
+    "Dispatch tools run calls and invoices. This workbook is the owner's view across service calls, installations, agreements, technicians, inventory, receivables, cash flow and taxes. If you already see that, you may not need it."
+   ],
+   [
+    "How long does data entry take?",
+    "Fair. Owners who already export from their field software will find it quicker; the Quick Start shows what to enter first."
+   ],
+   [
+    "Will it get me through the slow season?",
+    "No tool can promise that. It shows monthly numbers so you can plan for it."
+   ],
+   [
+    "Does it dispatch technicians?",
+    "No. It is an analysis workbook, not dispatch software."
+   ]
+  ],
+  "not": [
+   "Contractors without desktop Microsoft Excel",
+   "Anyone needing dispatch, scheduling or invoicing software",
+   "Large multi-branch companies needing real-time reporting",
+   "Owners who will not log calls and jobs regularly"
+  ]
+ },
+ "landscaping": {
+  "title": "Landscaping Excel spreadsheet: job costs, crews",
+  "h1": "The landscaping spreadsheet for crew time, job costs and seasons.",
+  "near": [
+   "lawn-care",
+   "cleaning-service",
+   "pest-control"
+  ],
+  "terms": [
+   [
+    "Job profitability",
+    "What a property or job leaves after crew labor, materials and equipment time."
+   ],
+   [
+    "Crew productivity",
+    "How much billable work each crew completes for the hours it works."
+   ],
+   [
+    "Recurring contract revenue",
+    "Revenue from maintenance contracts that repeats each billing cycle."
+   ],
+   [
+    "Equipment cost per hour",
+    "What it actually costs to run a mower, trimmer or truck for an hour of work."
+   ],
+   [
+    "Accounts receivable",
+    "Money customers owe for completed jobs."
+   ],
+   [
+    "Seasonal revenue swing",
+    "How much revenue shifts between peak season and the slow months."
+   ]
+  ],
+  "qa": [
+   [
+    "My route app tracks jobs. Do I need this?",
+    "Route apps run the calendar and the map. This workbook adds job profitability, crew productivity, recurring contract revenue, cash flow and tax set-aside. If your app already answers those, you may not need it."
+   ],
+   [
+    "Does it work with only one truck?",
+    "Essential is designed for the core numbers: jobs, expenses, labor, a dashboard and a health snapshot. Elite is for owners managing crews and contracts."
+   ],
+   [
+    "Will it make my crews faster?",
+    "No tool can promise that. It shows the numbers so you can decide what to price, keep or change."
+   ],
+   [
+    "Does it schedule my routes or dispatch crews?",
+    "No. It is an analysis workbook, not routing or dispatch software."
+   ]
+  ],
+  "not": [
+   "Owners without desktop Microsoft Excel",
+   "Anyone needing route optimization, dispatch or invoicing software",
+   "Franchise systems requiring multi-location cloud reporting",
+   "Owners who will not log jobs and time regularly"
+  ]
+ },
+ "lawn-care": {
+  "title": "Lawn care Excel spreadsheet: profit by route",
+  "h1": "The lawn care spreadsheet that shows how each route performs.",
+  "near": [
+   "landscaping",
+   "pest-control",
+   "cleaning-service"
+  ],
+  "terms": [
+   [
+    "Revenue per route",
+    "What each route brings in for the time and drive between stops."
+   ],
+   [
+    "Recurring revenue",
+    "Revenue from mowing routes and season-long programs that repeats each cycle."
+   ],
+   [
+    "Crew productivity",
+    "How many stops or how much billed work each crew completes per hour on the route."
+   ],
+   [
+    "Program renewal rate",
+    "The share of fertilization, aeration and overseeding program customers who renew for the next season."
+   ],
+   [
+    "Equipment and fuel cost ratio",
+    "Equipment, vehicle and fuel costs as a share of revenue."
+   ],
+   [
+    "Accounts receivable",
+    "Money customers owe for completed visits and programs."
+   ]
+  ],
+  "qa": [
+   [
+    "My route app tracks my stops. Do I need this?",
+    "Route apps run the stop list. This workbook is the owner's view of route profit, recurring revenue, crew performance, seasonal programs, equipment and fuel costs, receivables, cash flow and taxes. If your app already shows that, you may not need it."
+   ],
+   [
+    "Does it work with one or two crews?",
+    "Essential covers the core: service visits, expenses, a dashboard, a health snapshot and tax set-aside."
+   ],
+   [
+    "Will it get me more customers?",
+    "No. It shows your numbers so you can decide which routes, programs and services to focus on."
+   ],
+   [
+    "Does it schedule my crews or plan my routes?",
+    "No. It is an analysis workbook, not routing or scheduling software."
+   ]
+  ],
+  "not": [
+   "Owners without desktop Microsoft Excel",
+   "Anyone needing route scheduling, dispatch or invoicing software",
+   "Franchise systems requiring multi-location cloud reporting",
+   "Owners who will not log service visits regularly"
+  ]
+ },
+ "manufacturing": {
+  "title": "Manufacturing cost Excel spreadsheet: unit cost",
+  "h1": "The manufacturing spreadsheet for production cost and margin.",
+  "near": [
+   "ecommerce",
+   "construction",
+   "small-business"
+  ],
+  "terms": [
+   [
+    "Cost per unit",
+    "What one unit costs to make once materials, labor and overhead are added up."
+   ],
+   [
+    "Product margin",
+    "What a product keeps after its true production cost, as a share of what it sold for."
+   ],
+   [
+    "Inventory on hand",
+    "The value of raw materials and finished goods sitting in the shop, tying up cash until they sell."
+   ],
+   [
+    "Accounts receivable",
+    "Money customers owe for orders already shipped."
+   ],
+   [
+    "Net margin",
+    "What the business keeps after all costs, as a share of revenue."
+   ],
+   [
+    "Open order value",
+    "The value of sales orders taken but not yet produced and shipped."
+   ]
+  ],
+  "qa": [
+   [
+    "I have accounting software. Do I need this?",
+    "Accounting software records transactions. This workbook builds per-product cost, production orders, inventory, profitability, cash flow and tax set-aside from them. If your software already breaks out cost and margin by product, you may not need it."
+   ],
+   [
+    "Is our shop too small for this?",
+    "Essential is designed for the core numbers: product setup, production entry, expenses, a dashboard, a health snapshot and tax and deductions. Elite is for shops that want cost and margin by product and by production order."
+   ],
+   [
+    "Will it make my products more profitable?",
+    "No tool can promise that. It shows cost and margin by product clearly so you can decide what to price, keep or drop."
+   ],
+   [
+    "Is it inventory or production-planning software?",
+    "No. It is an owner's analysis workbook, not inventory management or production-scheduling software."
+   ]
+  ],
+  "not": [
+   "Owners without desktop Microsoft Excel",
+   "Shops needing inventory management, MRP or shop-floor scheduling software",
+   "Large manufacturers requiring multi-user, real-time ERP systems",
+   "Owners who will not log production and costs regularly"
+  ]
+ },
+ "pest-control": {
+  "title": "Pest control Excel spreadsheet: routes, contracts",
+  "h1": "The pest control spreadsheet for routes and service contracts.",
+  "near": [
+   "lawn-care",
+   "landscaping",
+   "cleaning-service"
+  ],
+  "terms": [
+   [
+    "Revenue per route",
+    "What each route brings in for the time it takes."
+   ],
+   [
+    "Contract renewals",
+    "Service contracts coming up for renewal."
+   ],
+   [
+    "Revenue per technician",
+    "How much billed work each technician produces."
+   ],
+   [
+    "Recurring revenue",
+    "Revenue from contracts that repeats each month or quarter."
+   ],
+   [
+    "Chemical inventory value",
+    "The cost value of products on hand."
+   ],
+   [
+    "Accounts receivable",
+    "Money customers owe on invoices already sent."
+   ]
+  ],
+  "qa": [
+   [
+    "My routing software has reports. Do I need this?",
+    "Routing tools plan the day. This workbook is the owner's view of contracts, routes, technicians, chemical inventory, receivables, cash flow and taxes. If you already see that, you may not need it."
+   ],
+   [
+    "Does it work with only a few routes?",
+    "Essential covers the core: services, expenses, a dashboard, a health snapshot and tax set-aside."
+   ],
+   [
+    "Will it grow my customer base?",
+    "No. It shows your numbers so you can decide which routes, contracts and services to focus on."
+   ],
+   [
+    "Does it plan my routes?",
+    "No. It analyzes route profitability; it is not routing software."
+   ]
+  ],
+  "not": [
+   "Operators without desktop Microsoft Excel",
+   "Anyone needing routing, scheduling or invoicing software",
+   "Large multi-branch companies needing real-time reporting",
+   "Owners who will not log services regularly"
+  ]
+ },
+ "plumbing-contractor": {
+  "title": "Plumbing Excel spreadsheet: job costs and profit",
+  "h1": "The plumbing spreadsheet that shows cost and revenue by job.",
+  "near": [
+   "hvac",
+   "electrical-contractor",
+   "construction"
+  ],
+  "terms": [
+   [
+    "Callback rate",
+    "The share of jobs that require a return visit to fix the same problem."
+   ],
+   [
+    "Job margin",
+    "What a job keeps after labor and materials, separated by service call and install."
+   ],
+   [
+    "Revenue per technician",
+    "How much billed work each technician produces."
+   ],
+   [
+    "Active memberships",
+    "Customers on a current service plan, the base of recurring work."
+   ],
+   [
+    "Accounts receivable",
+    "Money owed on invoices already sent, especially on larger install jobs."
+   ],
+   [
+    "Average job value",
+    "Typical revenue per job, by service call versus install."
+   ]
+  ],
+  "qa": [
+   [
+    "My dispatch software has reports. Do I need this?",
+    "Dispatch software runs the calendar and the invoices. This workbook is the owner's view of job profit, callbacks, technician performance, memberships, receivables, cash flow and tax set-aside. If you already see all of that, you may not need it."
+   ],
+   [
+    "Does it work with only one truck?",
+    "Essential is built for the core numbers: jobs, expenses, a dashboard, a health snapshot and tax set-aside."
+   ],
+   [
+    "Will it stop my callbacks?",
+    "No tool can promise that. It shows which jobs, technicians or service types generate the most callbacks so you can address the cause."
+   ],
+   [
+    "Does it dispatch my technicians?",
+    "No. It is an analysis workbook, not dispatch or scheduling software."
+   ]
+  ],
+  "not": [
+   "Contractors without desktop Microsoft Excel",
+   "Anyone needing dispatch, scheduling or invoicing software",
+   "Large multi-branch companies needing real-time reporting",
+   "Owners who will not log jobs and callbacks regularly"
+  ]
+ },
+ "property-management": {
+  "title": "Property management Excel spreadsheet",
+  "h1": "The property management spreadsheet for income, fees and owner statements.",
+  "near": [
+   "rental-portfolio",
+   "airbnb",
+   "cleaning-service"
+  ],
+  "terms": [
+   [
+    "Management fee income",
+    "What the management company actually earns, separate from the rent collected on owners' behalf."
+   ],
+   [
+    "Vacancy cost",
+    "What an empty unit costs in lost rent between tenants."
+   ],
+   [
+    "Unit profitability",
+    "What each managed unit nets once its own maintenance and costs are counted."
+   ],
+   [
+    "Lease renewal rate",
+    "How many expiring leases get renewed instead of turning into vacancies."
+   ],
+   [
+    "Owner distributions",
+    "What is actually paid out to each property owner after fees and expenses."
+   ],
+   [
+    "Accounts receivable",
+    "Rent and fees billed but not yet collected."
+   ]
+  ],
+  "qa": [
+   [
+    "I have property management software. Do I need this?",
+    "Property management software runs leasing, maintenance tickets and tenant communication. This workbook is the owner-facing financial view: statements, fee income, vacancy cost, per-unit profitability and tax set-aside. They can run side by side."
+   ],
+   [
+    "Does it work with only a few units?",
+    "Essential covers the core: property setup, rent and expense entry, vacancy tracking, property P&L, a dashboard and tax set-aside."
+   ],
+   [
+    "Will it get me more owner clients?",
+    "No. It shows your numbers so you can run cleaner statements and decide which units are worth managing."
+   ],
+   [
+    "Does it send the owner statements for me?",
+    "No. It is an analysis workbook, not statement delivery or accounting software."
+   ]
+  ],
+  "not": [
+   "Managers without desktop Microsoft Excel",
+   "Anyone needing tenant screening, online rent collection or maintenance ticketing software",
+   "Large management companies needing real-time multi-user cloud reporting",
+   "Managers who will not log rent and expenses regularly"
+  ]
+ },
+ "rental-portfolio": {
+  "title": "Rental property Excel spreadsheet: income, NOI",
+  "h1": "The rental property spreadsheet for income, expenses and occupancy.",
+  "near": [
+   "property-management",
+   "airbnb",
+   "1099-income"
+  ],
+  "terms": [
+   [
+    "NOI (net operating income)",
+    "What a property earns from rent after operating expenses, before the mortgage payment."
+   ],
+   [
+    "Cap rate",
+    "NOI divided by property value, the return a property produces on its own, independent of how it is financed."
+   ],
+   [
+    "Cash-on-cash return",
+    "Annual cash flow divided by the actual cash invested, what the money you put in is returning this year."
+   ],
+   [
+    "DSCR (debt service coverage ratio)",
+    "NOI divided by the mortgage payment, the number a lender checks before approving a loan or refinance."
+   ],
+   [
+    "Vacancy rate",
+    "The share of days a unit sat empty, which is the rent you did not collect."
+   ],
+   [
+    "Equity growth",
+    "How much ownership stake has grown through loan paydown and appreciation across the portfolio."
+   ]
+  ],
+  "qa": [
+   [
+    "I already track rent in a spreadsheet. What does this add?",
+    "A rent log shows income. This workbook calculates NOI, cap rate, cash-on-cash return, DSCR and equity growth across every property. If a rent log already answers those, you may not need it."
+   ],
+   [
+    "Is it too much for one or two properties?",
+    "Essential is built for the core numbers on a smaller portfolio: property setup, income, expenses, performance and a dashboard. Elite is for owners who want NOI, cap rate, DSCR and portfolio-wide analysis."
+   ],
+   [
+    "Does it manage my tenants or collect rent?",
+    "No. It is an owner's analysis workbook, not tenant management or rent collection software."
+   ],
+   [
+    "Will it get me a better refinance rate?",
+    "No. It calculates the cap rate, DSCR and equity numbers a lender looks at, so you can walk in knowing them. The rate itself is the lender's decision."
+   ]
+  ],
+  "not": [
+   "Owners without desktop Microsoft Excel",
+   "Property management companies managing rental properties for other owners for a fee",
+   "Anyone looking for tenant screening, rent collection or lease-signing software",
+   "Owners who will not log income and expenses regularly"
+  ]
+ },
+ "restaurant": {
+  "title": "Restaurant Excel spreadsheet: food, labor, profit",
+  "h1": "The restaurant spreadsheet for food cost, labor cost and margin.",
+  "near": [
+   "small-business",
+   "ecommerce",
+   "cleaning-service"
+  ],
+  "terms": [
+   [
+    "Prime cost",
+    "Food cost plus labor cost as a percentage of sales, the single number that decides whether a restaurant is viable."
+   ],
+   [
+    "Food cost percentage",
+    "What food costs as a share of food sales."
+   ],
+   [
+    "Labor cost percentage",
+    "What labor costs as a share of sales."
+   ],
+   [
+    "Covers",
+    "The count of guests served in a period, the base number behind every per-guest average."
+   ],
+   [
+    "Average check",
+    "Revenue divided by covers, what each guest actually spends."
+   ],
+   [
+    "Food waste cost",
+    "The dollar value of food spoiled, over-prepped or thrown out, tracked apart from the cost of food actually sold."
+   ]
+  ],
+  "qa": [
+   [
+    "My POS shows sales. Do I need this?",
+    "POS systems report sales and tickets well. This workbook is the owner's view across daily sales, prime cost, menu item cost, labor, food waste, vendors, cash flow and taxes in one place. If your POS reports already answer those, you may not need it."
+   ],
+   [
+    "Do I have to enter data every night?",
+    "That is a fair concern. The workbook needs daily sales and expenses entered or pasted in, and the Daily Manager Review sheet is built as a short end-of-shift habit, not a long one."
+   ],
+   [
+    "Will this lower my food cost?",
+    "No tool can promise that. It shows prime cost, menu item cost and food waste clearly so you can decide what to change on the menu, in the kitchen or on the schedule."
+   ],
+   [
+    "Does it price my menu for me?",
+    "No. The Menu Cost Calculator shows what a dish costs to make against what it sells for. Pricing the menu is still your call."
+   ]
+  ],
+  "not": [
+   "Owners without desktop Microsoft Excel",
+   "Anyone needing POS, online ordering or reservation software",
+   "Multi-location groups needing real-time cloud reporting across every site",
+   "Owners who will not log daily sales and costs regularly"
+  ]
+ },
+ "roofing": {
+  "title": "Roofing Excel spreadsheet: job costs and profit",
+  "h1": "The roofing spreadsheet that shows cost and profit by job.",
+  "near": [
+   "construction",
+   "hvac",
+   "electrical-contractor"
+  ],
+  "terms": [
+   [
+    "Job margin",
+    "What a job keeps after materials, labor and crew costs."
+   ],
+   [
+    "Bid accuracy",
+    "How close the estimated cost came to what the job actually cost."
+   ],
+   [
+    "Lead conversion",
+    "The share of leads that become signed estimates."
+   ],
+   [
+    "AR aging",
+    "Unpaid invoices and insurance claims grouped by how long they have been outstanding."
+   ],
+   [
+    "Crew performance",
+    "How much revenue and margin each crew produces across its job sites."
+   ],
+   [
+    "Cash flow",
+    "Money in and out each month, which can lag profit when insurance claims take months to pay."
+   ]
+  ],
+  "qa": [
+   [
+    "My roofing software tracks bids and jobs. Do I need this?",
+    "Roofing production software builds the estimate and schedules the crew. This workbook is the owner's view of job costing, crew performance, AR aging, cash flow and tax set-aside. If your software already shows that, you may not need it."
+   ],
+   [
+    "Does it work with only one crew?",
+    "Essential is built for the core numbers: job revenue, expenses, a dashboard, a health snapshot and tax set-aside. Elite is for owners managing crews and job sites."
+   ],
+   [
+    "Will it make my bids more accurate?",
+    "No tool can promise that. It shows what a job actually cost against what it was bid, so you can price the next one with real numbers."
+   ],
+   [
+    "Does it build estimates or handle insurance claims?",
+    "No. It is an analysis workbook, not estimating or claims-management software."
+   ]
+  ],
+  "not": [
+   "Roofers without desktop Microsoft Excel",
+   "Anyone needing estimating, scheduling or claims-management software",
+   "Large firms requiring multi-user, real-time job reporting",
+   "Owners who will not log jobs and costs regularly"
+  ]
+ },
+ "small-business": {
+  "title": "Small business Excel spreadsheet: profit, cash",
+  "h1": "The small business spreadsheet for revenue, expenses and health.",
+  "near": [
+   "1099-income",
+   "ecommerce",
+   "restaurant"
+  ],
+  "terms": [
+   [
+    "Net margin",
+    "What the business keeps after every expense, as a share of revenue."
+   ],
+   [
+    "Business health score",
+    "A single score that rolls revenue, margin, cash and other signals into one number you can track month to month."
+   ],
+   [
+    "Profit leak",
+    "A cost or margin problem the Profit Leak Detector flags because it looks out of line with the numbers around it."
+   ],
+   [
+    "Accounts receivable aging",
+    "How long unpaid customer invoices have been open, grouped into buckets."
+   ],
+   [
+    "Revenue by customer",
+    "How much of total revenue comes from each customer, so the important ones are visible."
+   ],
+   [
+    "Tax set-aside",
+    "An estimate of what to hold back for taxes based on the year's numbers so far."
+   ]
+  ],
+  "qa": [
+   [
+    "I have bookkeeping software. Do I need this?",
+    "Bookkeeping software is built for compliant records. This workbook adds a business health score, profit leak detection, customer ranking and tax set-aside planning in one place. If your software already answers those, you may not need it."
+   ],
+   [
+    "Why not get the industry-specific version?",
+    "If your business matches one of ProfitIQS's industry-specific systems, a trade, a clinic, an agency, a shop, that version will fit better because it already has the job costing, crew tracking or client pipeline your industry needs. This system is for businesses that do not fit one of those, or owners who want one simple system without the extra sheets."
+   ],
+   [
+    "Will this grow my business?",
+    "No tool can promise that. The workbook shows your numbers clearly; what changes is up to the decisions you make with them."
+   ]
+  ],
+  "not": [
+   "Owners without desktop Microsoft Excel",
+   "Businesses that fit one of ProfitIQS's industry-specific systems better",
+   "Anyone looking for bookkeeping, invoicing or payroll software",
+   "Owners who will not log revenue and expenses regularly"
+  ]
+ },
+ "trucking-owner-operator": {
+  "title": "Trucking cost per mile Excel spreadsheet",
+  "h1": "The trucking spreadsheet for cost per mile and profit per load.",
+  "near": [
+   "1099-income",
+   "auto-repair",
+   "small-business"
+  ],
+  "terms": [
+   [
+    "Cost per mile",
+    "What it actually costs to run the truck one mile, counting fuel, maintenance, insurance, payments and the owner's own pay."
+   ],
+   [
+    "Revenue per mile",
+    "What a load pays per mile driven, before costs are counted."
+   ],
+   [
+    "Load profitability",
+    "What a load leaves after fuel, mileage cost and broker fees, not just the rate on the rate confirmation."
+   ],
+   [
+    "Operating margin",
+    "What is left of revenue after every real operating cost, including the owner's own pay."
+   ],
+   [
+    "Fuel cost per mile",
+    "Fuel spend divided by miles driven, tracked as diesel prices move."
+   ],
+   [
+    "Deadhead percentage",
+    "The share of miles driven empty, with no paying load, between stops."
+   ]
+  ],
+  "qa": [
+   [
+    "My ELD or load board shows loads and miles. Do I need this?",
+    "ELDs and load boards track dispatch and hours of service. This workbook adds cost per mile, load profitability, fuel intelligence and tax set-aside in one place. If your current tools already answer those, you may not need it."
+   ],
+   [
+    "Is it too much for one truck?",
+    "Essential is built for exactly that: load revenue, expenses, a dashboard and a health snapshot for a single truck. Elite adds load-by-load profitability, fuel intelligence and forecasting for operators who want to go deeper."
+   ],
+   [
+    "Will this get me better paying loads?",
+    "No. It shows you the real cost and margin on the loads you already run, so you can decide which lanes and brokers to keep or drop."
+   ],
+   [
+    "Does it handle dispatching or IFTA filing?",
+    "No. It is an analysis and record-keeping workbook, not dispatch or filing software."
+   ]
+  ],
+  "not": [
+   "Owner-operators without desktop Microsoft Excel",
+   "Anyone looking for dispatch, ELD or IFTA filing software",
+   "Large fleets needing multi-user cloud reporting across many trucks",
+   "Owner-operators who will not log loads and expenses regularly"
+  ]
+ }
+}

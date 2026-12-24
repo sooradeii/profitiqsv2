@@ -1,10 +1,13 @@
+import { pic as picture } from "../pic.js";
 import { useLayoutEffect, useRef, useState } from "react";
 import { motion, useMotionValue, useMotionValueEvent, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { pictures } from "../trades.js";
+import { links } from "../links.js";
+import { near, seo, tradeFaq, what } from "../seo.js";
 import hooks from "../data/hooks.json";
 import { PlayLink, Vsl } from "../parts/Vsl.jsx";
 import { Workbook, SAYS } from "../parts/Workbook.jsx";
-import { Count, Prices, Promise60, Questions, Rise } from "../parts/Blocks.jsx";
+import { Count, Prices, Promise60, Questions, Rise, Terms } from "../parts/Blocks.jsx";
 
 const clamp = (v) => Math.min(1, Math.max(0, v));
 const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
@@ -57,11 +60,11 @@ export default function Trade({ t, sheets }) {
           <div className="field" ref={field}>
             <span ref={probe} className="wordprobe" aria-hidden="true"><span>{t.label}</span>{words.map((x) => <span key={x}>{x}</span>)}</span>
             {box && <motion.div className={"word" + (box.stack ? " stack" : "")} aria-hidden="true" style={{ y: wordY }}><span style={{ fontSize: box.size }}>{box.stack ? words.map((x) => <i key={x}>{x}</i>) : t.label}</span></motion.div>}
-            {box && pic && <motion.div className="thing" style={{ width: tall * pic[1], height: tall, x: px, y: py, scale: ps }}><img src={`/hero/${pic[0]}.webp`} alt="" /></motion.div>}
+            {box && pic && <motion.div className="thing" style={{ width: tall * pic[1], height: tall, x: px, y: py, scale: ps }}><img {...picture(pic[0], tall * pic[1])} alt="" /></motion.div>}
             <motion.div className="book-at" style={{ y, left: box ? left : "4%", width: box ? book : "92%" }}><Workbook sheets={sheets} at={at} onPick={pick} file={`${t.label} Elite 2026.xlsx`} /></motion.div>
           </div>
           <div className="panel">
-            <h1>{t.line}</h1>
+            <h1>{seo[t.slug].h1}</h1>
             <div className="pitch"><p>{up || still ? <>{SAYS[sheets[at].kind]} Sample numbers.</> : <>The {t.label} workbook for Excel. From $97, paid once.</>}</p><div className="two"><a className="button" href="#prices">See the prices</a><PlayLink film={t.slug} /></div></div>
           </div>
         </div>
@@ -69,6 +72,7 @@ export default function Trade({ t, sheets }) {
       <Vsl film={t.slug} line={hooks[t.slug][0]} pic={pic?.[0]} cta={["See the prices", "#prices"]} note={`The ${t.label} workbook, opened and explained on screen.`} />
       <section className="inside">
         <Rise as="h2">Every sheet in the file.</Rise>
+        <p className="what">{what(t)}</p>
         <div className="inside-row">
           {parts.map(([name, b]) => (
             <div key={name}>
@@ -79,9 +83,15 @@ export default function Trade({ t, sheets }) {
           ))}
         </div>
       </section>
+      <section className="nums">
+        <Rise as="h2">Six numbers, in plain words.</Rise>
+        <Terms slug={t.slug} />
+        <a className="plain" href={links.numbers}>Numbers for every business</a>
+      </section>
       <Prices trade={t} />
       <Promise60 />
-      <section className="ask"><Rise as="h2">Before you buy.</Rise><Questions only={["Do I need Excel experience?", "How do I get the files?", "Is there a monthly fee?", "How do I choose?"]} /></section>
+      <section className="ask"><Rise as="h2">Before you buy.</Rise><Questions list={tradeFaq(t)} /></section>
+      <nav className="near" aria-label="Similar businesses"><span>Not quite your business?</span>{near(t).map((x) => <a className="plain" key={x.slug} href={`/industries/${x.slug}`}>{x.label}</a>)}<a className="plain" href={links.industries}>All 21</a></nav>
     </>
   );
 }

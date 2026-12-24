@@ -12,7 +12,7 @@ export default function Product({ t, tier, sheets }) {
   return (
     <>
       <Top word={`$${x.price}`} things={pic ? [pic[0]] : []} card={!pic && <><div className="xl-title">{t.label} {books[books.length - 1] === "elite" ? "Elite" : "Essential"} 2026.xlsx</div><ul>{t[books[books.length - 1]].sheets.slice(0, 9).map((s) => <li key={s}>{s}</li>)}</ul></>}>
-        <h1>{t.label} {x.name}</h1>
+        <h1>{t.label} spreadsheet, {x.name}</h1>
         <div className="pitch"><p>{x.line} Paid once, 60 days to return it.</p><div className="two"><a className="button" href={t[tier].buy}>Buy {x.name}, ${x.price}</a><PlayLink film={t.slug} /></div></div>
       </Top>
       <Vsl film={t.slug} line={hooks[t.slug][0]} pic={pic?.[0]} cta={[`Buy ${x.name}, $${x.price}`, t[tier].buy]} note={`The ${t.label} workbook, opened and explained on screen.`} />
@@ -38,7 +38,7 @@ export default function Product({ t, tier, sheets }) {
       </section>
       <Prices trade={t} focus={tier} />
       <Promise60 />
-      <section className="ask"><h2>Before you buy.</h2><Questions only={["Do I need Excel experience?", "How do I get the files?", "Is there a monthly fee?", "Where do I pay?"]} /></section>
+      <section className="ask"><h2>Before you buy.</h2><Questions only={["Do I need Excel experience?", "Does it work in Google Sheets or on a phone?", "How do I get the files?", "Is there a monthly fee?", "Where do I pay?"]} /></section>
     </>
   );
 }

@@ -1,3 +1,5 @@
+import { pic as picture } from "../pic.js";
+import { Celebrate } from "../parts/Gem.jsx";
 import legal from "../data/legal.json";
 import { useState } from "react";
 import hooks from "../data/hooks.json";
@@ -8,7 +10,7 @@ import { affiliateMail, AskForOne, Glass, Mail } from "../parts/Find.jsx";
 import { PlayLink, Vsl } from "../parts/Vsl.jsx";
 import { links, EMAIL, PHONE } from "../links.js";
 import { Top } from "../parts/Top.jsx";
-import { Questions, Rise } from "../parts/Blocks.jsx";
+import { Questions, Rise, Terms } from "../parts/Blocks.jsx";
 
 export function Legal({ page }) {
   const linkify = (s) => s.split(/(support@profitiqs\.com)/).map((x, i) => (x === EMAIL ? <a key={i} href={`mailto:${EMAIL}`}>{x}</a> : x));
@@ -44,17 +46,25 @@ const KIT = "https://www.profitiqs.com/downloads/affiliate-kit/";
 export function ThankYou() {
   return (
     <>
-      <Top word="Thank you" things={["calculator", "shoes", "plant", "wrench", "pizza-a"]}><h1>Your order went through.</h1><div className="pitch"><p>Digistore24 is emailing your files to the address you used at checkout.</p></div></Top>
-      <section className="steps after">
-        <h2>What happens now.</h2>
+      <Celebrate><h1>You just picked up a gem.</h1><div className="pitch"><p>Your order went through. Digistore24 is emailing your files to you.</p><a className="button" href="#next">What to do now</a></div></Celebrate>
+      <section className="steps after" id="next">
+        <h2>Open your workbook.</h2>
         <ol>
           <li><h3>Check your email</h3><p>Digistore24 sends your order confirmation and your download. Not there after a few minutes? Look in spam or promotions.</p></li>
-          <li><h3>Download your workbook</h3><p>Save the files from that email on your computer. You do not need an account or a login.</p></li>
-          <li><h3>Open the Quick Start</h3><p>It shows you where to type your first numbers.</p></li>
+          <li><h3>Save the files</h3><p>Download them to your computer. You do not need an account or a login.</p></li>
+          <li><h3>Type your first number</h3><p>Open the Quick Start. It shows you where to begin.</p></li>
         </ol>
         <p className="small">Digistore24 took the payment, so your card statement shows a charge from Digistore24, not from ProfitIQS. <a className="plain" href={links.refund}>Refund policy</a></p>
       </section>
       <section className="ask"><h2>Something missing?</h2><div className="help"><p>No email, a file that does not open or a question about the bill: write or call and we will help.</p><a className="button" href={`mailto:${EMAIL}?subject=${encodeURIComponent("Help with my order")}`}>Email support</a><a className="plain" href={`tel:${PHONE.replace(/ /g, "")}`}>{PHONE}</a></div></section>
+    </>
+  );
+}
+export function Numbers() {
+  return (
+    <>
+      <Top word="Numbers" things={["calculator", "truck", "key", "pizza-a"]}><h1>Business numbers, in plain words.</h1><div className="pitch"><p>What owners in 21 kinds of business watch, and what each number means.</p><a className="button" href={links.industries}>Find my business</a></div></Top>
+      {trades.map((t) => <section className="nums list" id={t.slug} key={t.slug}><h2>{t.label}</h2><Terms slug={t.slug} /><a className="plain" href={`/industries/${t.slug}`}>See the {t.label} spreadsheet</a></section>)}
     </>
   );
 }
@@ -106,7 +116,7 @@ export function Affiliates() {
         {hits.length ? <div className="kits-body">
           <ul>{hits.map((x) => <li key={x.slug}><button aria-pressed={x.slug === slug} onClick={() => pick(x.slug)}>{x.label}<span>{MB(x.slug)}</span></button></li>)}</ul>
           <div className="kit">
-            <img src={`/hero/${pictures[slug][0]}.webp`} alt="" />
+            <img {...picture(pictures[slug][0], "(max-width: 760px) 80vw, 500px")} alt="" />
             <h3>{t.label} kit</h3>
             <p>Real openers from this kit. Copy one and try it.</p>
             <ul>{hooks[slug].slice(0, 3).map((h, i) => <li key={h}><span>{h}</span><button className="plain" onClick={() => copy(h, i)}>{said === i ? "Copied" : "Copy"}</button></li>)}</ul>
@@ -132,7 +142,7 @@ export function Credits() {
     <article className="prose">
       <h1>Photo credits</h1>
       <p>The wrench, the cleaning spray, the plant, the key, the apartment building, the rent sign, the calculator, the white car, the megaphone, the light bulb, the insect, the open sign and the robot arm are pictures from Unsplash, used under the Unsplash License. We cut them out of their backgrounds.</p>
-      <p>The other objects on this site, such as the truck, the mower, the excavator, the house and the smile, are pictures made with AI. They do not show real customers or their property.</p>
+      <p>The other objects on this site, such as the truck, the mower, the excavator, the house, the smile and the blue gem, are pictures made with AI. They do not show real customers or their property.</p>
       <p>The spreadsheets are real sheets from our own workbooks, shown with the sample numbers that come in the files.</p>
     </article>
   );

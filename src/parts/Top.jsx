@@ -1,3 +1,4 @@
+import { pic as picture } from "../pic.js";
 import { useLayoutEffect, useRef, useState } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { pictures } from "../trades.js";
@@ -34,5 +35,5 @@ function Thing({ n, i, total, b, p, still }) {
   const x = one ? b.w * (phone ? 0.5 : 0.79) - w / 2 : b.w * (phone ? 0 : 0.03) + slot * (i + 0.5) - w / 2;
   const top = one && !phone ? (b.h - h) / 2 : b.h - h - (one ? 0 : (i % 2) * 18) - 14;
   const y = useTransform(p, [0, 1], still ? [0, 0] : [0, 60 + (i % 3) * 70]);
-  return <motion.div className="thing" style={{ width: w, height: h, x, top, y }}><img style={{ animationDelay: `${i * 0.06}s` }} src={`/hero/${n}.webp`} alt="" /></motion.div>;
+  return <motion.div className="thing" style={{ width: w, height: h, x, top, y }}><img style={{ animationDelay: `${i * 0.06}s` }} {...picture(n, w)} alt="" /></motion.div>;
 }
