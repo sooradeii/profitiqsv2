@@ -1,5 +1,5 @@
 import { pic as picture } from "../pic.js";
-import { Celebrate } from "../parts/Gem.jsx";
+import { Celebrate } from "../parts/Celebrate.jsx";
 import legal from "../data/legal.json";
 import { useState } from "react";
 import hooks from "../data/hooks.json";
@@ -46,7 +46,7 @@ const KIT = "https://www.profitiqs.com/downloads/affiliate-kit/";
 export function ThankYou() {
   return (
     <>
-      <Celebrate><h1>You just picked up a gem.</h1><div className="pitch"><p>Your order went through. Digistore24 is emailing your files to you.</p><a className="button" href="#next">What to do now</a></div></Celebrate>
+      <Celebrate><h1>It is all yours now.</h1><div className="pitch"><p>Your order went through. Digistore24 is emailing your files to you.</p><a className="button" href="#next">What to do now</a></div></Celebrate>
       <section className="steps after" id="next">
         <h2>Open your workbook.</h2>
         <ol>
@@ -142,7 +142,7 @@ export function Credits() {
     <article className="prose">
       <h1>Photo credits</h1>
       <p>The wrench, the cleaning spray, the plant, the key, the apartment building, the rent sign, the calculator, the white car, the megaphone, the light bulb, the insect, the open sign and the robot arm are pictures from Unsplash, used under the Unsplash License. We cut them out of their backgrounds.</p>
-      <p>The other objects on this site, such as the truck, the mower, the excavator, the house, the smile and the blue gem, are pictures made with AI. They do not show real customers or their property.</p>
+      <p>The other objects on this site, such as the truck, the mower, the excavator, the house and the smile, are pictures made with AI. They do not show real customers or their property.</p>
       <p>The spreadsheets are real sheets from our own workbooks, shown with the sample numbers that come in the files.</p>
     </article>
   );
