@@ -13,7 +13,10 @@ export function Celebrate({ children }) {
   useLayoutEffect(() => {
     const m = () => {
       const w = field.current.clientWidth, h = field.current.clientHeight, stack = w < 760, [all, ...each] = [...probe.current.children].map((x) => x.getBoundingClientRect().width / 100);
-      setB({ w, h, stack, size: stack ? Math.min((w * 0.94) / Math.max(...each), h * 0.36) : Math.min((w * 0.95) / all, h * 0.7) });
+      if (!stack) return setB({ w, h, stack, pad: 0, size: Math.min((w * 0.95) / all, h * 0.7) });
+      // Phone: the words must fit above the workbook. Two lines when there is room, one line on short screens.
+      const c = card({ w, h, stack }), room = h - c.lift - c.h - 12, one = Math.min((w * 0.93) / all, room / 1.1), two = Math.min((w * 0.94) / Math.max(...each), (room - 12) / 1.96), lines = two > one * 1.15;
+      setB({ w, h, stack, lines, size: lines ? two : one, pad: Math.max(0, (room - (lines ? two * 1.9 : one * 1.02)) / 2) });
     };
     m(); const ro = new ResizeObserver(m); ro.observe(field.current); document.fonts?.ready.then(m); return () => ro.disconnect();
   }, []);
@@ -33,7 +36,7 @@ export function Celebrate({ children }) {
         <span ref={probe} className="wordprobe" aria-hidden="true"><span>Thank you</span>{words.map((x) => <span key={x}>{x}</span>)}</span>
         {b && run > 0 && <>
           {!still && <motion.i key={"r" + run} className="wave" initial={{ scale: 0, opacity: 1 }} animate={{ scale: 1, opacity: [1, 1, 0] }} transition={{ delay: 1.3, duration: 1.1, ease: [0.16, 1, 0.3, 1] }} style={{ width: b.w * 1.5, height: b.w * 1.5, left: b.w / 2 - b.w * 0.75, top: b.h / 2 - b.w * 0.75 }} />}
-          <motion.div key={"w" + run} className={"word" + (b.stack ? " stack" : "")} aria-hidden="true" initial={still ? false : { y: b.h, scale: 0.7 }} animate={{ y: 0, scale: 1 }} transition={{ delay: 1.45, type: "spring", stiffness: 120, damping: 15 }}><span style={{ fontSize: b.size }}>{b.stack ? words.map((x) => <i key={x}>{x}</i>) : "Thank you"}</span></motion.div>
+          <motion.div key={"w" + run} className={"word" + (b.lines ? " stack" : "")} aria-hidden="true" initial={still ? false : { y: b.h, scale: 0.7 }} animate={{ y: 0, scale: 1 }} transition={{ delay: 1.45, type: "spring", stiffness: 120, damping: 15 }}><span style={{ fontSize: b.size, marginTop: b.pad }}>{b.lines ? words.map((x) => <i key={x}>{x}</i>) : "Thank you"}</span></motion.div>
           <Burst key={"b" + run} b={b} still={still} on={on} />
           <Yours key={"g" + run} b={b} still={still} onClick={again} />
         </>}
