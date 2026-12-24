@@ -80,7 +80,7 @@ h2 { font-size: clamp(32px, 4.2vw, 78px); }
   :root { --side: 20px; }
   body { font-size: 17px; }
   .menu { height: 68px; } .menu { gap: 16px; } .menu nav { gap: 18px; font-size: 16px; } .menu .wide { display: none; } .brand { font-size: 17px; }
-  .hero { height: 540svh; } .stage { top: 68px; height: calc(100svh - 68px); }
+  .hero { height: 540svh; } .stage { top: 68px; height: calc(100svh - 68px); height: calc(100dvh - 68px); transition: height .25s ease-out; } /* dvh: fills the space when the phone's address bar slides away */
   .panel { flex-direction: column; align-items: stretch; gap: 12px; padding: 18px 20px 20px; } h1 { font-size: 31px; }
   .pitch { flex-direction: column; align-items: stretch; gap: 14px; } .pitch p { max-width: none; font-size: 17px; } .pitch .button { justify-content: center; }
   .bill { bottom: auto; display: block; font-size: 17px; } .bill ul { width: 100%; padding-top: 32px; } .bill li { flex-direction: row; justify-content: space-between; padding-top: 3px; }

@@ -29,10 +29,10 @@ export function Top({ word, things = [], card, children }) {
 }
 function Thing({ n, i, total, b, p, still }) {
   const r = SIZE[n], phone = b.w < 760;
-  const slot = (b.w * (phone ? 1.0 : 0.94)) / total;
-  const one = total === 1;
-  const h = one ? Math.min(b.h * (phone ? 0.56 : 0.86), (b.w * (phone ? 0.8 : 0.36)) / r) : Math.min(b.h * 0.62, (slot * 0.96) / r), w = h * r;
-  const x = one ? b.w * (phone ? 0.5 : 0.79) - w / 2 : b.w * (phone ? 0 : 0.03) + slot * (i + 0.5) - w / 2;
+  const slot = (b.w * 0.94) / total;
+  const one = total === 1, pile = phone && total > 1; // on a phone they overlap, so each one stays big
+  const h = one ? Math.min(b.h * (phone ? 0.56 : 0.86), (b.w * (phone ? 0.8 : 0.36)) / r) : pile ? Math.min(b.h * 0.5, (b.w * 0.46) / r) : Math.min(b.h * 0.62, (slot * 0.96) / r), w = h * r;
+  const x = one ? b.w * (phone ? 0.5 : 0.79) - w / 2 : pile ? (b.w + 28 - w) * (i / (total - 1)) - 14 : b.w * 0.03 + slot * (i + 0.5) - w / 2;
   const top = one && !phone ? (b.h - h) / 2 : b.h - h - (one ? 0 : (i % 2) * 18) - 14;
   const y = useTransform(p, [0, 1], still ? [0, 0] : [0, 60 + (i % 3) * 70]);
   return <motion.div className="thing" style={{ width: w, height: h, x, top, y }}><img style={{ animationDelay: `${i * 0.06}s` }} {...picture(n, w)} alt="" /></motion.div>;
