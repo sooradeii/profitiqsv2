@@ -1,0 +1,1283 @@
+[
+ {
+  "slug": "1099-income",
+  "label": "1099 Contractor",
+  "name": "1099 Contractor Management System",
+  "cat": "Freelance & Contracting",
+  "line": "Keep 1099 income, expenses, mileage, and tax reserves organized in one place.",
+  "who": "Freelancers, contractors, and self-employed workers who file 1099 income.",
+  "essential": {
+   "sheets": [
+    "Setup",
+    "Client Setup",
+    "Revenue Entry",
+    "Expense Entry",
+    "Mileage Log",
+    "Client Performance",
+    "Tax & Deductions",
+    "Dashboard",
+    "Accountant Export",
+    "Business Health Snapshot"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/725579",
+   "formulas": 426,
+   "guide": 44
+  },
+  "elite": {
+   "sheets": [
+    "Executive Dashboard",
+    "Executive Summary",
+    "Client Database",
+    "Revenue Center",
+    "Expense Center",
+    "Mileage Center",
+    "Invoice Tracker",
+    "Accounts Receivable",
+    "Cash Flow Center",
+    "Monthly Profit Center",
+    "Client Profitability",
+    "Service Profitability",
+    "KPI Scorecard",
+    "Business Health Score",
+    "Financial Goals Center",
+    "Forecasting Center",
+    "Profit Leak Detector",
+    "Insights Center",
+    "Estimated Tax Center",
+    "Quarterly Tax Planner",
+    "Deduction Maximizer",
+    "Year-End Tax Package",
+    "Settings"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/725595",
+   "formulas": 8301,
+   "guide": 62
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/725604"
+  }
+ },
+ {
+  "slug": "airbnb",
+  "label": "Airbnb",
+  "name": "Airbnb Business Intelligence System",
+  "cat": "Hospitality",
+  "line": "See the full revenue and expense picture behind every booking, not just the payout total.",
+  "who": "Short-term rental hosts and Airbnb operators managing one or more units.",
+  "essential": {
+   "sheets": [
+    "Setup",
+    "Property Setup",
+    "Booking Revenue",
+    "Expense Entry",
+    "Property Performance",
+    "Tax & Deductions",
+    "Dashboard",
+    "Accountant Export",
+    "Business Health Snapshot"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727147",
+   "formulas": 829,
+   "guide": 37
+  },
+  "elite": {
+   "sheets": [
+    "Executive Dashboard",
+    "Executive Summary",
+    "Property Setup",
+    "Occupancy Tracker",
+    "Cleaning Operations",
+    "Maintenance Center",
+    "Booking Revenue",
+    "Operating Expenses",
+    "Property Profitability",
+    "Cash Flow Center",
+    "ADR RevPAR Analytics",
+    "KPI Scorecard",
+    "Business Health Score",
+    "Forecasting Center",
+    "ROI Center",
+    "Property Rankings",
+    "Profit Leak Detector",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727003",
+   "formulas": 27383,
+   "guide": 54
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/726212"
+  }
+ },
+ {
+  "slug": "auto-repair",
+  "label": "Auto Repair Shop",
+  "name": "Auto Repair Shop Business Intelligence System",
+  "cat": "Automotive",
+  "line": "See the real cost behind every repair order, not just what you bill.",
+  "who": "Independent auto repair shop owners tracking repair orders, labor, and parts.",
+  "essential": {
+   "sheets": [
+    "Setup",
+    "Repair Order Entry",
+    "Expense Entry",
+    "Tax & Deductions",
+    "Dashboard",
+    "Accountant Export",
+    "Business Health Snapshot"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727149",
+   "formulas": 336,
+   "guide": 36
+  },
+  "elite": {
+   "sheets": [
+    "Executive Command Center",
+    "Lead Tracker",
+    "Customer Database",
+    "Vehicle Database",
+    "Repair Order Center",
+    "Service Advisor Center",
+    "Technician Performance",
+    "Labor Sales Tracker",
+    "Parts Sales Tracker",
+    "Inventory Control Center",
+    "Supplier Database",
+    "Warranty Tracker",
+    "Comeback Tracker",
+    "Expense Tracker",
+    "Revenue Tracker",
+    "Cash Flow Center",
+    "Accounts Receivable Center",
+    "Customer Analytics Center",
+    "Vehicle Analytics Center",
+    "Service Analytics Center",
+    "Bay Utilization Center",
+    "Shop Productivity Center",
+    "KPI Scorecard",
+    "Business Health Score",
+    "Profit Leak Detector",
+    "Forecasting Center",
+    "Benchmarking Center",
+    "Fleet Account Tracker",
+    "Equipment Tracker",
+    "Monthly Business Review",
+    "Annual Performance Center",
+    "Executive Report Center",
+    "Strategic Planning Center",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727007",
+   "formulas": 59304,
+   "guide": 65
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/720175"
+  }
+ },
+ {
+  "slug": "cleaning-service",
+  "label": "Cleaning Service",
+  "name": "Cleaning Service Business Intelligence System",
+  "cat": "Home Services",
+  "line": "Track job costs and crew hours across every cleaning contract.",
+  "who": "Cleaning service owners managing recurring and one-off jobs.",
+  "essential": {
+   "sheets": [
+    "Setup",
+    "Job Revenue Entry",
+    "Expense Entry",
+    "Tax & Deductions",
+    "Dashboard",
+    "Accountant Export",
+    "Business Health Snapshot"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727150",
+   "formulas": 376,
+   "guide": 35
+  },
+  "elite": {
+   "sheets": [
+    "Executive Dashboard",
+    "Executive Summary",
+    "Customer Database",
+    "Customer Retention",
+    "Crew Database",
+    "Crew Productivity",
+    "Service Revenue",
+    "Job Profitability",
+    "Contract Tracker",
+    "Recurring Revenue",
+    "Expense Tracker",
+    "Accounts Receivable",
+    "Cash Flow Center",
+    "KPI Scorecard",
+    "Business Health Score",
+    "Profit Leak Detector",
+    "Forecasting Center",
+    "Benchmarking Center",
+    "Customer Analytics Center",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727013",
+   "formulas": 3759,
+   "guide": 66
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/726679"
+  }
+ },
+ {
+  "slug": "construction",
+  "label": "Construction",
+  "name": "Construction Job Cost Intelligence System",
+  "cat": "Construction",
+  "line": "See real job costs against budget before they become a problem.",
+  "who": "Construction contractors and project managers tracking job-cost budgets.",
+  "essential": {
+   "sheets": [
+    "Setup",
+    "Project Entry",
+    "Expense Entry",
+    "Tax & Deductions",
+    "Dashboard",
+    "Accountant Export",
+    "Business Health Snapshot"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727151",
+   "formulas": 154,
+   "guide": 34
+  },
+  "elite": {
+   "sheets": [
+    "Executive Dashboard",
+    "Executive Summary",
+    "Project Portfolio",
+    "Job Cost Center",
+    "WIP Center",
+    "Change Order Center",
+    "Revenue Tracker",
+    "Expense Tracker",
+    "Cash Flow Center",
+    "Accounts Receivable",
+    "KPI Scorecard",
+    "Project Profitability",
+    "Business Health Score",
+    "Profit Leak Detector",
+    "Forecasting Center",
+    "Benchmarking Center",
+    "Customer Analytics Center",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727018",
+   "formulas": 2156,
+   "guide": 53
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/726738"
+  }
+ },
+ {
+  "slug": "dental-practice",
+  "label": "Dental Practice",
+  "name": "Dental Practice Business Intelligence System",
+  "cat": "Healthcare",
+  "line": "Turn practice production and collections into a clear operating picture.",
+  "who": "Dental practice owners and office managers tracking production and overhead.",
+  "essential": {
+   "sheets": [
+    "Setup",
+    "Revenue Entry",
+    "Expense Entry",
+    "Tax & Deductions",
+    "Dashboard",
+    "Accountant Export",
+    "Business Health Snapshot"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727153",
+   "formulas": 114,
+   "guide": 34
+  },
+  "elite": {
+   "sheets": [
+    "Executive Dashboard",
+    "Executive Summary",
+    "Setup",
+    "Revenue Entry",
+    "Cost Entry",
+    "Patient Database",
+    "New Patient Tracker",
+    "Appointment Center",
+    "Recall Tracker",
+    "Treatment Tracker",
+    "Case Acceptance Center",
+    "Provider Productivity",
+    "Hygiene Department",
+    "Procedure Profitability",
+    "Patient Lifetime Value",
+    "Insurance Claims Center",
+    "Payroll Center",
+    "Staff Productivity",
+    "Dental Supply Center",
+    "Equipment Center",
+    "Marketing ROI Center",
+    "Accounts Receivable",
+    "Collections Center",
+    "Cash Flow Center",
+    "KPI Scorecard",
+    "Business Health Score",
+    "Profit Leak Detector",
+    "Forecasting Center",
+    "Provider Rankings",
+    "Patient Retention Center",
+    "Growth Opportunity Center",
+    "Benchmarking Center",
+    "Monthly Executive Review",
+    "Strategic Planner",
+    "Executive Reports",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727022",
+   "formulas": 2988,
+   "guide": 84
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/726768"
+  }
+ },
+ {
+  "slug": "digital-marketing-agency",
+  "label": "Digital Marketing Agency",
+  "name": "Digital Marketing Agency Business Intelligence System",
+  "cat": "Professional Services",
+  "line": "See which clients and services are performing well.",
+  "who": "Digital marketing agency owners managing client accounts and retainers.",
+  "essential": {
+   "sheets": [
+    "Setup",
+    "Client Revenue Entry",
+    "Expense Entry",
+    "Tax & Deductions",
+    "Dashboard",
+    "Accountant Export",
+    "Business Health Snapshot"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727160",
+   "formulas": 114,
+   "guide": 42
+  },
+  "elite": {
+   "sheets": [
+    "Executive Dashboard",
+    "Executive Summary",
+    "Client Setup",
+    "Revenue Entry",
+    "Cost Entry",
+    "Lead Tracker",
+    "Sales Pipeline",
+    "Client Retainer Center",
+    "Project Tracker",
+    "Service Profitability",
+    "Accounts Receivable Center",
+    "Cash Flow Center",
+    "KPI Scorecard",
+    "Business Health Score",
+    "Profit Leak Detector",
+    "Forecasting Center",
+    "Benchmarking Center",
+    "Client Profitability Center",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727027",
+   "formulas": 744,
+   "guide": 71
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/726791"
+  }
+ },
+ {
+  "slug": "ecommerce",
+  "label": "Ecommerce",
+  "name": "Ecommerce Business Intelligence System",
+  "cat": "Retail & Ecommerce",
+  "line": "Track true product margin after fees, shipping, and returns.",
+  "who": "Ecommerce sellers tracking product-level revenue and cost.",
+  "essential": {
+   "sheets": [
+    "Product Setup",
+    "Sales Tracker",
+    "Cost Tracker",
+    "Dashboard",
+    "Setup",
+    "Tax & Deductions",
+    "Accountant Export",
+    "Business Health Snapshot"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727170",
+   "formulas": 2351,
+   "guide": 42
+  },
+  "elite": {
+   "sheets": [
+    "Executive Dashboard",
+    "Executive Summary",
+    "Product Master",
+    "Inventory Center",
+    "Purchase Orders",
+    "Supplier Management",
+    "Order Tracker",
+    "Sales Channels",
+    "Ad Spend Tracker",
+    "Refunds & Returns",
+    "Cash Flow Center",
+    "Financial Statements",
+    "SKU Profitability",
+    "Customer Analytics",
+    "KPI Scorecard",
+    "Business Health Score",
+    "Forecasting Center",
+    "Profit Leak Detector",
+    "Benchmarking Center",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727053",
+   "formulas": 6571,
+   "guide": 72
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/726796"
+  }
+ },
+ {
+  "slug": "electrical-contractor",
+  "label": "Electrical Contractor",
+  "name": "Electrical Contractor Business Intelligence System",
+  "cat": "Trades",
+  "line": "See job-level cost and revenue across every electrical contract.",
+  "who": "Electrical contractors tracking job costs, labor, and materials.",
+  "essential": {
+   "sheets": [
+    "Setup",
+    "Job Revenue Entry",
+    "Expense Entry",
+    "Tax & Deductions",
+    "Dashboard",
+    "Accountant Export",
+    "Business Health Snapshot"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727177",
+   "formulas": 211,
+   "guide": 41
+  },
+  "elite": {
+   "sheets": [
+    "Executive Dashboard",
+    "Executive Summary",
+    "Lead Tracker",
+    "Electrician Setup",
+    "Job Management",
+    "Electrician Performance",
+    "Revenue Tracker",
+    "Expense Tracker",
+    "Customer Database",
+    "AR Aging",
+    "Cash Flow Center",
+    "KPI Scorecard",
+    "Business Health Score",
+    "Profit Leak Detector",
+    "Forecasting Center",
+    "Benchmarking Center",
+    "Customer Analytics Center",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727356",
+   "formulas": 1703,
+   "guide": 71
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/726838"
+  }
+ },
+ {
+  "slug": "hvac",
+  "label": "HVAC",
+  "name": "HVAC Business Intelligence System",
+  "cat": "Trades",
+  "line": "Know which jobs, techs, and service lines are actually performing well.",
+  "who": "HVAC contractors tracking install jobs and service calls.",
+  "essential": {
+   "sheets": [
+    "Setup",
+    "Job Revenue Entry",
+    "Expense Entry",
+    "Tax & Deductions",
+    "Dashboard",
+    "Accountant Export",
+    "Business Health Snapshot"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727197",
+   "formulas": 228,
+   "guide": 41
+  },
+  "elite": {
+   "sheets": [
+    "Executive Dashboard",
+    "Executive Summary",
+    "Lead Tracker",
+    "Estimate Center",
+    "Work Order Center",
+    "Service Call Tracker",
+    "Revenue Tracker",
+    "Expense Tracker",
+    "Technician Performance",
+    "Customer Database",
+    "Maintenance Agreements",
+    "Installation Tracker",
+    "Inventory Center",
+    "Vehicle & Labor Center",
+    "Customer Analytics",
+    "Service Analytics",
+    "Cash Flow Center",
+    "Accounts Receivable",
+    "KPI Scorecard",
+    "Business Health Score",
+    "Profit Leak Detector",
+    "Forecasting Center",
+    "Benchmarking Center",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727055",
+   "formulas": 3458,
+   "guide": 78
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/726868"
+  }
+ },
+ {
+  "slug": "landscaping",
+  "label": "Landscaping",
+  "name": "Landscaping Business Intelligence System",
+  "cat": "Home Services",
+  "line": "Track crew time, job cost, and seasonal performance in one system.",
+  "who": "Landscaping business owners managing crews and recurring contracts.",
+  "essential": {
+   "sheets": [
+    "Setup",
+    "Job Tracker",
+    "Revenue Tracker",
+    "Expense Tracker",
+    "Labor Tracker",
+    "Customer Database",
+    "Tax & Deductions",
+    "Dashboard",
+    "Business Health Snapshot",
+    "Accountant Export",
+    "Monthly Summary",
+    "Annual Performance",
+    "Reports"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727202",
+   "formulas": 6717,
+   "guide": 51
+  },
+  "elite": {
+   "sheets": [
+    "Executive Dashboard",
+    "Executive Summary",
+    "Job Tracker",
+    "Labor Tracker",
+    "Customer Database",
+    "Equipment Tracker",
+    "Vehicle Tracker",
+    "Service Analytics",
+    "Crew Performance",
+    "Monthly Business Review",
+    "Annual Performance Center",
+    "Revenue Tracker",
+    "Expense Tracker",
+    "Cash Flow Center",
+    "Accounts Receivable",
+    "KPI Scorecard",
+    "Business Health Score",
+    "Profit Leak Detector",
+    "Forecasting Center",
+    "Benchmarking Center",
+    "Customer Analytics Center",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727122",
+   "formulas": 4502,
+   "guide": 64
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/726882"
+  }
+ },
+ {
+  "slug": "lawn-care",
+  "label": "Lawn Care",
+  "name": "Lawn Care Business Intelligence System",
+  "cat": "Home Services",
+  "line": "See real route performance, not just total revenue.",
+  "who": "Lawn care business owners managing recurring routes and seasonal work.",
+  "essential": {
+   "sheets": [
+    "Setup",
+    "Service Visits",
+    "Expense Entry",
+    "Tax & Deductions",
+    "Dashboard",
+    "Accountant Export",
+    "Business Health Snapshot"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727205",
+   "formulas": 116,
+   "guide": 45
+  },
+  "elite": {
+   "sheets": [
+    "Executive Dashboard",
+    "Executive Summary",
+    "Lead Tracker",
+    "Customer Database",
+    "Service Contract Ctr",
+    "Recurring Revenue Ctr",
+    "Route Mgmt Center",
+    "Route Density Analytic",
+    "Lawn Mowing Tracker",
+    "Fertilization Program",
+    "Weed Control Center",
+    "Aeration Program Ctr",
+    "Overseeding Program",
+    "Irrigation Svc Tracker",
+    "Crew Performance Ctr",
+    "Revenue Tracker",
+    "Expense Tracker",
+    "Equipment Tracker",
+    "Vehicle Mgmt Center",
+    "Fuel Tracking Center",
+    "Labor Tracker",
+    "Accounts Receivable",
+    "Cash Flow Center",
+    "KPI Scorecard",
+    "Business Health Score",
+    "Profit Leak Detector",
+    "Forecasting Center",
+    "Benchmarking Center",
+    "Customer Analytics Ctr",
+    "Service Analytics Ctr",
+    "Customer Retention Ctr",
+    "Marketing ROI Center",
+    "Monthly Business Review",
+    "Annual Performance Ctr",
+    "Strategic Planning Ctr",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727123",
+   "formulas": 24216,
+   "guide": 79
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/726894"
+  }
+ },
+ {
+  "slug": "manufacturing",
+  "label": "Manufacturing",
+  "name": "Manufacturing Business Intelligence System",
+  "cat": "Industrial",
+  "line": "Track production cost and margin down to the run.",
+  "who": "Small manufacturers tracking production cost, output, and margin.",
+  "essential": {
+   "sheets": [
+    "Setup",
+    "Product Setup",
+    "Production Entry",
+    "Expense Entry",
+    "Tax & Deductions",
+    "Dashboard",
+    "Accountant Export",
+    "Business Health Snapshot"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727212",
+   "formulas": 712,
+   "guide": 46
+  },
+  "elite": {
+   "sheets": [
+    "Executive Dashboard",
+    "Executive Summary",
+    "Product Master",
+    "Production Orders",
+    "Sales Orders",
+    "Revenue Tracker",
+    "Expense Tracker",
+    "Cost Accounting",
+    "Product Profitability",
+    "Inventory Control",
+    "Customer Database",
+    "AR Aging",
+    "Cash Flow Center",
+    "KPI Scorecard",
+    "Business Health Score",
+    "Profit Leak Detector",
+    "Forecasting Center",
+    "Benchmarking Center",
+    "Customer Analytics Center",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727124",
+   "formulas": 12386,
+   "guide": 74
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/726901"
+  }
+ },
+ {
+  "slug": "pest-control",
+  "label": "Pest Control",
+  "name": "Pest Control Business Intelligence System",
+  "cat": "Home Services",
+  "line": "See route and contract performance across your service area.",
+  "who": "Pest control operators managing recurring service contracts.",
+  "essential": {
+   "sheets": [
+    "Setup",
+    "Service Entry",
+    "Expense Entry",
+    "Tax & Deductions",
+    "Dashboard",
+    "Accountant Export",
+    "Business Health Snapshot"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727215",
+   "formulas": 112,
+   "guide": 44
+  },
+  "elite": {
+   "sheets": [
+    "Executive Dashboard",
+    "Executive Summary",
+    "Customer Database",
+    "Service Contracts",
+    "Service Call Log",
+    "Route Management",
+    "Technician Performance",
+    "Revenue Analytics",
+    "Expense Tracker",
+    "Chemical Inventory",
+    "Accounts Receivable",
+    "Cash Flow Center",
+    "KPI Scorecard",
+    "Business Health Score",
+    "Profit Leak Detector",
+    "Forecasting Center",
+    "Benchmarking Center",
+    "Customer Analytics Center",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727125",
+   "formulas": 2376,
+   "guide": 72
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/726913"
+  }
+ },
+ {
+  "slug": "plumbing-contractor",
+  "label": "Plumbing Contractor",
+  "name": "Plumbing Contractor Business Intelligence System",
+  "cat": "Trades",
+  "line": "See job-level cost and revenue across every plumbing call.",
+  "who": "Plumbing contractors tracking job costs, labor, and materials.",
+  "essential": {
+   "sheets": [
+    "Setup",
+    "Job Revenue Entry",
+    "Expense Entry",
+    "Tax & Deductions",
+    "Dashboard",
+    "Accountant Export",
+    "Business Health Snapshot"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727224",
+   "formulas": 114,
+   "guide": 37
+  },
+  "elite": {
+   "sheets": [
+    "Executive Dashboard",
+    "Executive Summary",
+    "Technician Setup",
+    "Job Revenue Entry",
+    "Install Direct Cost",
+    "Customer Database",
+    "Customer Retention Center",
+    "Customer Lifetime Value",
+    "Service Call Tracker",
+    "Dispatch Center",
+    "Technician Productivity",
+    "Technician Scorecard",
+    "Callback Tracker",
+    "Install Project Tracker",
+    "Job Profitability Center",
+    "Estimating Center",
+    "Membership Plan Center",
+    "Recurring Revenue Center",
+    "Membership Sales Tracker",
+    "Lead Source Tracker",
+    "Marketing ROI Center",
+    "Sales Pipeline",
+    "Expense Entry",
+    "Revenue Tracker",
+    "Accounts Receivable",
+    "Collections Center",
+    "Cash Flow Center",
+    "Payroll Center",
+    "Budget Center",
+    "Inventory Center",
+    "Vendor Center",
+    "Purchase Order Center",
+    "KPI Scorecard",
+    "Business Health Score",
+    "Profit Leak Detector",
+    "Forecasting Center",
+    "Benchmarking Center",
+    "Customer Analytics Center",
+    "Monthly Executive Review",
+    "Strategic Planner",
+    "Executive Reports",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727126",
+   "formulas": 27605,
+   "guide": 54
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/726917"
+  }
+ },
+ {
+  "slug": "property-management",
+  "label": "Property Management",
+  "name": "Property Management Business Intelligence System",
+  "cat": "Real Estate",
+  "line": "See a clear owner statement after every expense and fee.",
+  "who": "Property managers tracking income and expenses across managed units.",
+  "essential": {
+   "sheets": [
+    "Property Setup",
+    "Rent Entry",
+    "Expense Entry",
+    "Vacancy Tracker",
+    "Property P&L",
+    "Dashboard",
+    "Setup",
+    "Tax & Deductions",
+    "Business Health Snapshot",
+    "Accountant Export"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727228",
+   "formulas": 1641,
+   "guide": 39
+  },
+  "elite": {
+   "sheets": [
+    "Executive Dashboard",
+    "Executive Summary",
+    "Property Setup",
+    "Tenant Manager",
+    "Lease Tracker",
+    "Vacancy Tracker",
+    "Maintenance Tracker",
+    "Owner Tracker",
+    "Monthly Review",
+    "Executive Report",
+    "Rent Entry",
+    "Expense Entry",
+    "Property P&L",
+    "Accounts Receivable",
+    "Unit Profitability",
+    "KPI Command Center",
+    "Business Health",
+    "Cashflow Forecast",
+    "Benchmarks",
+    "Action Center",
+    "Owner Analytics Center",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727129",
+   "formulas": 25791,
+   "guide": 54
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/726920"
+  }
+ },
+ {
+  "slug": "rental-portfolio",
+  "label": "Rental Property",
+  "name": "Rental Property Management System",
+  "cat": "Real Estate",
+  "line": "Track income, expenses, and occupancy across your rental properties.",
+  "who": "Owners of more than one rental property who manage income, expenses, and occupancy across units.",
+  "essential": {
+   "sheets": [
+    "Setup",
+    "Property Setup",
+    "Income Entry",
+    "Expense Entry",
+    "Property Performance",
+    "Tax & Deductions",
+    "Dashboard",
+    "Accountant Export",
+    "Business Health Snapshot"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727230",
+   "formulas": 761,
+   "guide": 39
+  },
+  "elite": {
+   "sheets": [
+    "Executive Dashboard",
+    "Executive Summary",
+    "Property Setup",
+    "Loan Summary",
+    "Property Performance",
+    "Property Portfolio Center",
+    "Property Rankings",
+    "Portfolio Performance",
+    "Portfolio Growth Tracker",
+    "Tenant Database",
+    "Lease Tracker",
+    "Vacancy Tracker",
+    "Tenant Retention Center",
+    "Rent Collection Center",
+    "Maintenance Center",
+    "Work Order Center",
+    "CapEx Tracker",
+    "Vendor Center",
+    "NOI Center",
+    "Cap Rate Center",
+    "Cash-on-Cash Return",
+    "DSCR Center",
+    "Equity Growth Center",
+    "Refinance Analyzer",
+    "Income Entry",
+    "Expense Entry",
+    "Cash Flow Center",
+    "Accounts Receivable",
+    "Budget Center",
+    "Reserve Fund Center",
+    "KPI Scorecard",
+    "Business Health Score",
+    "Profit Leak Detector",
+    "Forecasting Center",
+    "Monthly Executive Review",
+    "Benchmarking Center",
+    "Strategic Planner",
+    "Executive Reports",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727132",
+   "formulas": 26340,
+   "guide": 58
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/726923"
+  }
+ },
+ {
+  "slug": "restaurant",
+  "label": "Restaurant",
+  "name": "Restaurant Business Intelligence System",
+  "cat": "Hospitality",
+  "line": "See real food and labor cost against every dollar of sales.",
+  "who": "Restaurant owners and operators tracking prime cost and margin.",
+  "essential": {
+   "sheets": [
+    "Setup",
+    "Daily Sales",
+    "Expense Entry",
+    "Tax & Deductions",
+    "Dashboard",
+    "Accountant Export",
+    "Business Health Snapshot"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727276",
+   "formulas": 515,
+   "guide": 37
+  },
+  "elite": {
+   "sheets": [
+    "Executive Dashboard",
+    "Executive Summary",
+    "Daily Sales",
+    "Menu Cost Calculator",
+    "Labor Tracker",
+    "Reservation Tracker",
+    "Food Waste Tracker",
+    "Vendor Performance",
+    "Daily Manager Review",
+    "Expense Tracker",
+    "Cash Flow Center",
+    "KPI Scorecard",
+    "Business Health Score",
+    "Profit Leak Detector",
+    "Forecasting Center",
+    "Benchmarking Center",
+    "Menu Intelligence Center",
+    "Prime Cost Center",
+    "Executive Intelligence",
+    "Weekly Review",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727135",
+   "formulas": 1453,
+   "guide": 54
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/726927"
+  }
+ },
+ {
+  "slug": "roofing",
+  "label": "Roofing",
+  "name": "Roofing Business Intelligence System",
+  "cat": "Construction",
+  "line": "See job-level cost and revenue across every roofing contract.",
+  "who": "Roofing contractors tracking job costs, crews, and materials.",
+  "essential": {
+   "sheets": [
+    "Setup",
+    "Job Revenue Entry",
+    "Expense Entry",
+    "Tax & Deductions",
+    "Dashboard",
+    "Accountant Export",
+    "Business Health Snapshot"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727326",
+   "formulas": 523,
+   "guide": 37
+  },
+  "elite": {
+   "sheets": [
+    "Start Here",
+    "Executive Dashboard",
+    "Executive Summary",
+    "Lead Tracker",
+    "Estimate Center",
+    "Job Management",
+    "Job Costing",
+    "Revenue Tracker",
+    "Expense Tracker",
+    "Customer Database",
+    "AR Aging",
+    "Cash Flow Center",
+    "Crew Performance",
+    "KPI Scorecard",
+    "Business Health Score",
+    "Profit Leak Detector",
+    "Forecasting Center",
+    "Benchmarking Center",
+    "Customer Analytics Center",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary",
+    "Glossary",
+    "Changelog",
+    "Core Engine"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727136",
+   "formulas": 1217,
+   "guide": 54
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/726936"
+  }
+ },
+ {
+  "slug": "small-business",
+  "label": "Small Business",
+  "name": "Small Business Command Center",
+  "cat": "General Business",
+  "line": "One command center for revenue, expenses, and business health.",
+  "who": "Small business owners who need one system for business and operational visibility.",
+  "essential": {
+   "sheets": [
+    "Setup",
+    "Revenue Entry",
+    "Expense Entry",
+    "Tax & Deductions",
+    "Dashboard",
+    "Accountant Export",
+    "Business Health Snapshot"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727345",
+   "formulas": 119,
+   "guide": 37
+  },
+  "elite": {
+   "sheets": [
+    "Executive Dashboard",
+    "Executive Summary",
+    "Business Profile",
+    "Revenue Center",
+    "Expense Center",
+    "Cash Flow Center",
+    "AR Aging",
+    "KPI Scorecard",
+    "Business Health Score",
+    "Profit Leak Detector",
+    "Forecasting Center",
+    "Benchmarking Center",
+    "Customer Analytics Center",
+    "Profit Intelligence",
+    "Growth Intelligence",
+    "Annual Planning",
+    "Scenario Planning",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727138",
+   "formulas": 8551,
+   "guide": 55
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/726937"
+  }
+ },
+ {
+  "slug": "trucking-owner-operator",
+  "label": "Trucking",
+  "name": "Trucking Owner-Operator Business Management System",
+  "cat": "Transportation",
+  "line": "See real cost per mile and per load, not just gross revenue.",
+  "who": "Owner-operators and small fleets tracking cost per mile and per load.",
+  "essential": {
+   "sheets": [
+    "Setup",
+    "Load Revenue",
+    "Expense Entry",
+    "Tax & Deductions",
+    "Dashboard",
+    "Accountant Export",
+    "Business Health Snapshot"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727354",
+   "formulas": 117,
+   "guide": 37
+  },
+  "elite": {
+   "sheets": [
+    "Executive Dashboard",
+    "Executive Summary",
+    "Settings",
+    "Load Revenue",
+    "Load Profitability Analyzer",
+    "Expense Tracker",
+    "Fuel Intelligence",
+    "Mileage Tracker",
+    "Cash Flow Center",
+    "AR Aging",
+    "KPI Scorecard",
+    "Business Health Score",
+    "Profit Leak Detector",
+    "Forecasting Center",
+    "Benchmarking Center",
+    "Customer Analytics Center",
+    "Weekly Review",
+    "Executive Intelligence",
+    "Tax Setup",
+    "Tax Reserve & VAT Center",
+    "Deduction Maximizer",
+    "Tax Readiness Center",
+    "Accountant Summary"
+   ],
+   "buy": "https://www.checkout-ds24.com/product/727139",
+   "formulas": 113695,
+   "guide": 55
+  },
+  "complete": {
+   "buy": "https://www.checkout-ds24.com/product/726941"
+  }
+ }
+]

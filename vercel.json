@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/videos/niches/:slug.mp4",
+      "destination": "/video/:slug.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/videos/affiliate-vsl.mp4",
+      "destination": "/video/affiliate-vsl.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/videos/profitiqs-vsl.mp4",
+      "destination": "/video/profitiqs.mp4",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(fonts|hero|video)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/:path((?!.*\\.).+)",
+      "destination": "/:path.html"
+    }
+  ]
+}
